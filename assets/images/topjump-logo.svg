@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="TopJump">
+  <rect x="2" y="2" width="60" height="60" rx="6" fill="#111111"/>
+  <rect x="5.5" y="5.5" width="53" height="53" rx="3" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.85"/>
+  <circle cx="32" cy="32" r="17" fill="none" stroke="#4cae4c" stroke-width="5.5"/>
+  <path d="M32 40V24M25 30.5L32 23.5l7 7" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

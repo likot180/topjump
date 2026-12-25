@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 64 64" fill="currentColor" role="img" aria-label="TopJump">
+  <path fill-rule="evenodd" d="M32 8a24 24 0 1 0 0 48a24 24 0 1 0 0-48zm0 7a17 17 0 1 1 0 34a17 17 0 1 1 0-34z"/>
+  <polygon points="32,20 43,31 38.8,35.2 35,31.4 35,44 29,44 29,31.4 25.2,35.2 21,31"/>
+</svg>

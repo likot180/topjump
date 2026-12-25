@@ -1,0 +1,154 @@
+/*
+ * TopJump control. All appearance comes from the --tj-* custom properties that the plugin prints
+ * per device (see Css_Builder); this file only holds the static rules. It is also used by the admin preview.
+ */
+
+.topjump {
+	--tj-w: var(--tj-size, 48px);
+	position: fixed;
+	z-index: 99990;
+	inset-block-start: var(--tj-top, auto);
+	inset-block-end: var(--tj-bottom, auto);
+	inset-inline-start: var(--tj-start, auto);
+	inset-inline-end: var(--tj-end, auto);
+	margin-inline: var(--tj-mi, 0);
+	margin-block: var(--tj-mb, 0);
+	box-sizing: border-box;
+	display: var(--tj-disp, grid);
+	place-items: center;
+	width: var(--tj-w);
+	height: var(--tj-w);
+	padding: 0;
+	border: 0;
+	border-radius: var(--tj-radius, 50%);
+	background: none;
+	color: var(--tj-fg, #fff);
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+	opacity: 0;
+	visibility: hidden;
+	transform: var(--tj-from, none);
+	transition: opacity var(--tj-dur, 200ms) ease, transform var(--tj-dur, 200ms) ease, visibility 0s linear var(--tj-dur, 200ms), scale 0.15s ease, --tj-hsx 0.15s ease;
+}
+
+/* Touch targets are never smaller than 44 px. */
+@media (pointer: coarse) {
+	.topjump {
+		--tj-w: max(var(--tj-size, 48px), 44px);
+	}
+}
+
+.topjump[hidden] {
+	display: none !important;
+}
+
+.topjump.is-visible {
+	opacity: 1;
+	visibility: visible;
+	transform: none;
+	transition-delay: 0s;
+}
+
+/* Background, border and shadows live on a layer so the background opacity is independent from the icon's. */
+.topjump::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	box-sizing: border-box;
+	border: var(--tj-border, none);
+	border-radius: inherit;
+	background: var(--tj-bg, #2271b1);
+	box-shadow: var(--tj-shadow, none);
+	opacity: var(--tj-bg-op, 0.92);
+	pointer-events: none;
+	transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+.topjump:hover,
+.topjump:focus-visible {
+	scale: var(--tj-hs, 1.08);
+}
+
+.topjump:hover::before,
+.topjump:focus-visible::before {
+	background: var(--tj-hbg, var(--tj-bg, #135e96));
+}
+
+/* Opacity on hover: the variables equal the normal ones unless the option is on. The layers are children, so the entrance/exit fade of the control itself is not touched. */
+.topjump:hover::before,
+.topjump:focus-visible::before {
+	opacity: var(--tj-bg-op-h, var(--tj-bg-op, 0.92));
+}
+
+.topjump:hover .topjump__icon,
+.topjump:focus-visible .topjump__icon {
+	opacity: var(--tj-icon-op-h, var(--tj-icon-op, 1));
+}
+
+.topjump:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 0;
+	box-shadow: 0 0 0 4px #1d2327;
+}
+
+.topjump__icon {
+	position: relative;
+	display: grid;
+	place-items: center;
+	width: 100%;
+	height: 100%;
+	opacity: var(--tj-icon-op, 1);
+	pointer-events: none;
+	transition: opacity 0.15s ease;
+}
+
+/* When devices use different icons, each variant is shown only on its devices (--tj-v0..2 set per media query). */
+.topjump__icon--v0 { display: var(--tj-v0, none); }
+.topjump__icon--v1 { display: var(--tj-v1, none); }
+.topjump__icon--v2 { display: var(--tj-v2, none); }
+
+.topjump__icon svg,
+.topjump__icon img {
+	display: block;
+	width: var(--tj-isize, 50%);
+	height: var(--tj-isize, 50%);
+	object-fit: contain;
+	transform: translate(var(--tj-ix, 0), var(--tj-iy, 0));
+	transition: scale 0.15s ease;
+}
+
+/* The icon alone can be enlarged on hover (--tj-ihs is already limited so that it stays inside the control). */
+.topjump:hover .topjump__icon svg,
+.topjump:hover .topjump__icon img,
+.topjump:focus-visible .topjump__icon svg,
+.topjump:focus-visible .topjump__icon img {
+	scale: var(--tj-ihs, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.topjump,
+	.topjump::before,
+	.topjump__icon {
+		transition: none;
+	}
+
+	.topjump:hover,
+	.topjump:focus-visible,
+	.topjump:hover .topjump__icon svg,
+	.topjump:hover .topjump__icon img,
+	.topjump:focus-visible .topjump__icon svg,
+	.topjump:focus-visible .topjump__icon img {
+		scale: none;
+	}
+
+	.topjump__icon svg,
+	.topjump__icon img {
+		transition: none;
+	}
+}
+
+@media print {
+	.topjump {
+		display: none !important;
+	}
+}

@@ -1,0 +1,948 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: TopJump 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+#: includes/admin/class-topjump-admin-assets.php:114
+msgid "Saving…"
+msgstr "Ukládání…"
+
+#: includes/admin/class-topjump-admin-assets.php:115 templates/admin/page.php:26
+msgid "Saved"
+msgstr "Uloženo"
+
+#: includes/admin/class-topjump-admin-assets.php:116 templates/admin/page.php:26
+msgid "Error – retry"
+msgstr "Chyba – opakovat"
+
+#: includes/admin/class-topjump-admin-assets.php:117
+msgid "You have unsaved changes."
+msgstr "Máte neuložené změny."
+
+#: includes/admin/class-topjump-admin-assets.php:118 includes/admin/class-topjump-fields.php:272 includes/admin/tabs/class-topjump-tab-devices.php:30
+msgid "PC"
+msgstr "PC"
+
+#: includes/admin/class-topjump-admin-assets.php:119 includes/admin/class-topjump-fields.php:273 includes/admin/tabs/class-topjump-tab-devices.php:32
+msgid "Tablet"
+msgstr "Tablet"
+
+#: includes/admin/class-topjump-admin-assets.php:120 includes/admin/class-topjump-fields.php:274 includes/admin/tabs/class-topjump-tab-devices.php:33
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/admin/class-topjump-admin-assets.php:122
+#, php-format
+msgid "%s: use PC settings"
+msgstr "%s: použít nastavení PC"
+
+#: includes/admin/class-topjump-admin-assets.php:123
+msgid "These are the PC settings. Turn the switch off to set this device separately."
+msgstr "Toto jsou nastavení PC. Vypněte přepínač, chcete-li toto zařízení nastavit samostatně."
+
+#: includes/admin/class-topjump-admin-assets.php:124 includes/admin/class-topjump-fields.php:295
+msgid "Fields marked \"overridden\" differ from the PC settings."
+msgstr "Pole označená „přepsáno“ se liší od nastavení PC."
+
+#: includes/admin/class-topjump-admin-assets.php:125
+msgid "Restore this section to defaults?"
+msgstr "Obnovit výchozí hodnoty této sekce?"
+
+#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:111 includes/frontend/class-topjump-frontend.php:113
+msgid "To top"
+msgstr "Nahoru"
+
+#: includes/admin/class-topjump-admin-assets.php:128
+#, php-format
+msgid "Limited to %s so the icon stays inside the control."
+msgstr "Omezeno na %s, aby ikona zůstala uvnitř ovládacího prvku."
+
+#: includes/admin/class-topjump-admin-assets.php:129
+msgid "Use the PC settings in this section?"
+msgstr "Použít v této sekci nastavení PC?"
+
+#: includes/admin/class-topjump-admin-assets.php:131
+#, php-format
+msgid "Overrides of the section \"%1$s\" will be removed for the device: %2$s, and the PC settings will be used. Other sections will not change."
+msgstr "Přepsání sekce „%1$s“ budou pro zařízení %2$s odstraněna a budou použita nastavení PC. Ostatní sekce se nezmění."
+
+#: includes/admin/class-topjump-admin-assets.php:133
+#, php-format
+msgid "The default values of the section \"%s\" will be restored. Other sections will not change."
+msgstr "Výchozí hodnoty sekce „%s“ budou obnoveny. Ostatní sekce se nezmění."
+
+#: includes/admin/class-topjump-admin-assets.php:135
+#, php-format
+msgid "The default values of the section \"%1$s\" will be restored for the device: %2$s. Other sections will not change."
+msgstr "Výchozí hodnoty sekce „%1$s“ budou obnoveny pro zařízení: %2$s. Ostatní sekce se nezmění."
+
+#: includes/admin/class-topjump-admin-assets.php:136
+msgid "Restore all settings to defaults?"
+msgstr "Obnovit všechna nastavení na výchozí?"
+
+#: includes/admin/class-topjump-admin-assets.php:137
+msgid "The default values of all settings on all tabs (PC, tablet and phone) will be restored."
+msgstr "Budou obnoveny výchozí hodnoty všech nastavení na všech kartách (PC, tablet a telefon)."
+
+#: includes/admin/class-topjump-admin-assets.php:138 templates/admin/dialog.php:19
+msgid "This cannot be undone."
+msgstr "Tuto akci nelze vrátit zpět."
+
+#: includes/admin/class-topjump-admin-assets.php:139 templates/admin/dialog.php:21
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: includes/admin/class-topjump-admin-assets.php:140 includes/admin/class-topjump-fields.php:249 includes/admin/tabs/class-topjump-tab-advanced.php:54
+msgid "Restore defaults"
+msgstr "Obnovit výchozí"
+
+#: includes/admin/class-topjump-admin-assets.php:141
+msgid "Choose an icon image"
+msgstr "Vyberte obrázek ikony"
+
+#: includes/admin/class-topjump-admin-assets.php:142
+msgid "Use this image"
+msgstr "Použít tento obrázek"
+
+#: includes/admin/class-topjump-admin-assets.php:143
+msgid "No image selected"
+msgstr "Není vybrán žádný obrázek"
+
+#: includes/admin/class-topjump-admin-assets.php:144
+msgid "The control is turned off on this device."
+msgstr "Ovládací prvek je na tomto zařízení vypnutý."
+
+#: includes/admin/class-topjump-admin-assets.php:145
+msgid "always visible"
+msgstr "vždy viditelné"
+
+#: includes/admin/class-topjump-admin-assets.php:147
+#, php-format
+msgid "threshold: %s"
+msgstr "práh: %s"
+
+#: includes/admin/class-topjump-admin-assets.php:148
+msgid "Pause"
+msgstr "Pozastavit"
+
+#: includes/admin/class-topjump-admin-assets.php:149 templates/admin/preview.php:49
+msgid "Play"
+msgstr "Přehrát"
+
+#: includes/admin/class-topjump-admin-assets.php:150
+msgid "no effect at this position"
+msgstr "při této poloze nemá vliv"
+
+#: includes/admin/class-topjump-admin-assets.php:151 templates/admin/preview.php:41 templates/button.php:17
+msgid "Back to top"
+msgstr "Zpět nahoru"
+
+#: includes/admin/class-topjump-admin-assets.php:152
+msgid "tap to expand"
+msgstr "klepnutím rozbalíte"
+
+#: includes/admin/class-topjump-admin-assets.php:153
+msgid "tap to collapse"
+msgstr "klepnutím sbalíte"
+
+#: includes/admin/class-topjump-admin-page.php:53 includes/admin/class-topjump-admin-page.php:54 templates/admin/page.php:23
+msgid "TopJump"
+msgstr "TopJump"
+
+#: includes/admin/class-topjump-admin-page.php:120
+msgid "You do not have permission to access this page."
+msgstr "Nemáte oprávnění k přístupu na tuto stránku."
+
+#: includes/admin/class-topjump-fields.php:156
+msgid "overridden"
+msgstr "přepsáno"
+
+#: includes/admin/class-topjump-fields.php:157
+msgid "restore from PC"
+msgstr "obnovit z PC"
+
+#: includes/admin/class-topjump-fields.php:215
+msgid "Unit"
+msgstr "Jednotka"
+
+#: includes/admin/class-topjump-fields.php:215
+msgid "Style"
+msgstr "Styl"
+
+#: includes/admin/class-topjump-fields.php:217
+msgid "Color"
+msgstr "Barva"
+
+#: includes/admin/class-topjump-fields.php:219
+msgid "Enabled"
+msgstr "Zapnuto"
+
+#: includes/admin/class-topjump-fields.php:221
+msgid "Slider"
+msgstr "Posuvník"
+
+#: includes/admin/class-topjump-fields.php:221 includes/admin/class-topjump-fields.php:227
+msgid "Value"
+msgstr "Hodnota"
+
+#: includes/admin/class-topjump-fields.php:248
+#, php-format
+msgid "Restore defaults: %s"
+msgstr "Obnovit výchozí: %s"
+
+#: includes/admin/class-topjump-fields.php:277
+msgid "Device"
+msgstr "Zařízení"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:25
+msgid "Advanced"
+msgstr "Pokročilé"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:29 includes/admin/tabs/class-topjump-tab-advanced.php:30
+msgid "Custom CSS"
+msgstr "Vlastní CSS"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:31
+msgid "Markup, @import, expression(), javascript: and url() with unsafe addresses are removed automatically. The button has the class .topjump."
+msgstr "Značky, @import, expression(), javascript: a url() s nebezpečnými adresami jsou automaticky odstraněny. Tlačítko má třídu .topjump."
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:34
+msgid "Script and selectors"
+msgstr "Skript a selektory"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:36
+msgid "Script loading"
+msgstr "Načítání skriptu"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:37
+msgid "defer and async do not block rendering"
+msgstr "defer a async neblokují vykreslování"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:41
+msgid "Deferred (defer)"
+msgstr "Odložené (defer)"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:42
+msgid "Asynchronous (async)"
+msgstr "Asynchronní (async)"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:43
+msgid "Standard (in the footer)"
+msgstr "Standardní (v patičce)"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:50
+msgid "Content selector"
+msgstr "Selektor obsahu"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:50
+msgid "CSS selectors for the \"start of content\" click target; the first match is used"
+msgstr "CSS selektory pro cíl „začátek obsahu“; použije se první shoda"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:53
+msgid "Reset"
+msgstr "Reset"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:54
+msgid "Restore all defaults"
+msgstr "Obnovit všechny výchozí hodnoty"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:54
+msgid "PC, tablet, phone and all other tabs"
+msgstr "PC, tablet, telefon a všechny ostatní karty"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:27
+msgid "Appearance"
+msgstr "Vzhled"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:35
+msgid "Classic"
+msgstr "Klasický"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:36
+msgid "Minimal"
+msgstr "Minimální"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:37
+msgid "Pill"
+msgstr "Pilulka"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:38
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:39 includes/admin/tabs/class-topjump-tab-appearance.php:71
+msgid "Gradient"
+msgstr "Přechod"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:42 includes/admin/tabs/class-topjump-tab-appearance.php:59
+msgid "Presets"
+msgstr "Předvolby"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:63
+msgid "Size and shape"
+msgstr "Velikost a tvar"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:64
+msgid "Control size"
+msgstr "Velikost ovládacího prvku"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:65
+msgid "Corner rounding"
+msgstr "Zaoblení rohů"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:65
+msgid "0 % = square, 50 % = circle"
+msgstr "0 % = čtverec, 50 % = kruh"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:66
+msgid "Control opacity"
+msgstr "Průhlednost ovládacího prvku"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:66
+msgid "100 % = fully visible"
+msgstr "100 % = plně viditelné"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:69
+msgid "Colors"
+msgstr "Barvy"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:70
+msgid "Control background color"
+msgstr "Barva pozadí ovládacího prvku"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:71
+msgid "instead of a single background color"
+msgstr "místo jedné barvy pozadí"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:72
+msgid "Second gradient color"
+msgstr "Druhá barva přechodu"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:73
+msgid "Gradient angle"
+msgstr "Úhel přechodu"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:74
+msgid "Arrow color"
+msgstr "Barva šipky"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:77
+msgid "Border and shadows"
+msgstr "Ohraničení a stíny"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:81
+msgid "Solid"
+msgstr "Plná"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:82
+msgid "Dashed"
+msgstr "Čárkovaná"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:83
+msgid "Dotted"
+msgstr "Tečkovaná"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:84 includes/core/class-topjump-icons.php:31
+msgid "Double"
+msgstr "Dvojitá"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:87
+msgid "Border"
+msgstr "Ohraničení"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:87
+msgid "width, style and color"
+msgstr "tloušťka, styl a barva"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:88
+msgid "Outer shadow"
+msgstr "Vnější stín"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:88 includes/admin/tabs/class-topjump-tab-appearance.php:91
+msgid "color and blur"
+msgstr "barva a rozostření"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:89
+msgid "Shadow thickness"
+msgstr "Tloušťka stínu"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:89
+msgid "how far the shadow extends"
+msgstr "jak daleko stín sahá"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:90
+msgid "Shadow position"
+msgstr "Poloha stínu"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:90 includes/admin/tabs/class-topjump-tab-appearance.php:92
+msgid "horizontal and vertical offset"
+msgstr "vodorovný a svislý posun"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:91
+msgid "Inner shadow"
+msgstr "Vnitřní stín"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:92
+msgid "Inner shadow position"
+msgstr "Poloha vnitřního stínu"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:25
+msgid "Behavior"
+msgstr "Chování"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:31
+msgid "Animations and hiding"
+msgstr "Animace a skrývání"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:33
+msgid "Appearing animation"
+msgstr "Animace zobrazení"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:102
+msgid "None"
+msgstr "Žádná"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:39
+msgid "Fade"
+msgstr "Prolnutí"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:40
+msgid "Fade + slide"
+msgstr "Prolnutí + posun"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:41
+msgid "Zoom"
+msgstr "Zvětšení"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:48
+msgid "Animation time"
+msgstr "Doba animace"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:49
+msgid "Auto-hide"
+msgstr "Automatické skrytí"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:49
+msgid "scrolling shows the control again; it never hides under the pointer or focus"
+msgstr "posunutí stránky ovládací prvek znovu zobrazí; nikdy se neskryje pod kurzorem ani při fokusu"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:49
+msgid "after"
+msgstr "po"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:51
+msgid "Scroll speed"
+msgstr "Rychlost posunu"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:56
+msgid "Smooth"
+msgstr "Plynulé"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:57
+msgid "Fast"
+msgstr "Rychlé"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:58
+msgid "Short"
+msgstr "Krátké"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:59
+msgid "Instant"
+msgstr "Okamžitě"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:67
+msgid "Click target"
+msgstr "Cíl kliknutí"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:72
+msgid "Top of the page"
+msgstr "Úplný začátek stránky"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:73
+msgid "Start of content (below the header)"
+msgstr "Začátek obsahu (pod záhlavím)"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:74
+msgid "Previous block / paragraph"
+msgstr "Předchozí blok / odstavec"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:81
+msgid "Offset"
+msgstr "Odsazení"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:81
+msgid "space for a sticky header"
+msgstr "místo pro přilepené záhlaví"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:84
+msgid "On hover"
+msgstr "Při najetí kurzorem"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:85
+msgid "How the control looks when the pointer is over it (on a phone: after a tap)."
+msgstr "Vzhled ovládacího prvku při najetí kurzorem (na telefonu po klepnutí)."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:86
+msgid "Background color on hover"
+msgstr "Barva pozadí při najetí"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:87
+msgid "Control enlargement on hover"
+msgstr "Zvětšení ovládacího prvku při najetí myší"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:87
+msgid "100 % = no size change"
+msgstr "100 % = beze změny velikosti"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:87
+msgid "Not available while the control expands on hover."
+msgstr "Není k dispozici, když se ovládací prvek při najetí myší rozšiřuje."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:88
+msgid "Icon enlargement on hover"
+msgstr "Zvětšení ikony při najetí myší"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:88
+msgid "100 % = no size change; the icon always stays inside the control"
+msgstr "100 % = beze změny velikosti; ikona vždy zůstane uvnitř ovládacího prvku"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Different opacity on hover"
+msgstr "Jiná průhlednost při najetí myší"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "The control and the icon change their opacity smoothly while the pointer is over them."
+msgstr "Ovládací prvek a ikona plynule změní průhlednost, dokud je nad nimi ukazatel."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+msgid "Control opacity on hover"
+msgstr "Průhlednost ovládacího prvku při najetí myší"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
+msgid "Icon opacity on hover"
+msgstr "Průhlednost ikony při najetí myší"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:95 includes/admin/tabs/class-topjump-tab-behavior.php:97
+msgid "Label on hover"
+msgstr "Popisek při najetí myší"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:98
+msgid "A short text while the pointer is over the control or it has keyboard focus. It is not shown on touch screens."
+msgstr "Krátký text, dokud je ukazatel nad ovládacím prvkem nebo má fokus klávesnice. Na dotykových obrazovkách se nezobrazuje."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:103
+msgid "Tooltip"
+msgstr "Popisek"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:104
+msgid "Control expands"
+msgstr "Ovládací prvek se rozšíří"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+msgid "Label text"
+msgstr "Text popisku"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+msgid "up to 60 characters; empty = default text"
+msgstr "až 60 znaků; prázdné = výchozí text"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:25
+msgid "Devices"
+msgstr "Zařízení"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:29
+msgid "Where the control is displayed"
+msgstr "Kde se ovládací prvek zobrazuje"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:31
+msgid "Separate tablet settings"
+msgstr "Samostatná nastavení pro tablet"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:31
+msgid "When off, tablets use the PC settings."
+msgstr "Když je vypnuto, tablet používá nastavení PC."
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:36
+msgid "Screen widths for tablet and phone"
+msgstr "Šířky obrazovky pro tablet a telefon"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:37
+msgid "The plugin recognizes the device by the width of the browser window. A narrower screen than the given value uses the tablet or phone settings instead of the PC settings."
+msgstr "Plugin rozpozná zařízení podle šířky okna prohlížeče. Užší obrazovka než zadaná hodnota používá nastavení tabletu nebo telefonu místo nastavení PC."
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:38
+msgid "Tablet: screen up to"
+msgstr "Tablet: obrazovka do"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:38
+msgid "wider = PC settings"
+msgstr "širší = nastavení PC"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:39
+msgid "Phone: screen up to"
+msgstr "Telefon: obrazovka do"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:39
+msgid "narrower = phone settings"
+msgstr "užší = nastavení telefonu"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:26
+msgid "Exclusions"
+msgstr "Vyloučení"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:61
+msgid "A switched-on option means: the control is NOT displayed on these pages."
+msgstr "Zapnutá volba znamená: na těchto stránkách se ovládací prvek NEZOBRAZUJE."
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:63
+msgid "Special pages"
+msgstr "Speciální stránky"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:66
+msgid "Home page"
+msgstr "Domovská stránka"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:67
+msgid "Posts page (blog)"
+msgstr "Stránka příspěvků (blog)"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:68
+msgid "Search results"
+msgstr "Výsledky vyhledávání"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:69
+msgid "404 error page"
+msgstr "Chybová stránka 404"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:103
+msgid "Content types"
+msgstr "Typy obsahu"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:107
+msgid "Archives and taxonomies"
+msgstr "Archivy a taxonomie"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:110
+msgid "All archives"
+msgstr "Všechny archivy"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:111
+msgid "Categories"
+msgstr "Kategorie"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:112
+msgid "Tags"
+msgstr "Štítky"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:113
+msgid "Authors"
+msgstr "Autoři"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:118
+msgid "Selected addresses"
+msgstr "Vybrané adresy"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:119
+msgid "ID list"
+msgstr "Seznam ID"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:119
+msgid "posts and pages, comma separated"
+msgstr "příspěvky a stránky, odděleno čárkou"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:120
+msgid "URL patterns"
+msgstr "Vzory URL adres"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:120
+msgid "one per line, * = any string"
+msgstr "jeden na řádek, * = libovolný řetězec"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:135
+msgid "Users"
+msgstr "Uživatelé"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:136
+msgid "Hide for logged-in users"
+msgstr "Skrýt pro přihlášené uživatele"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:137
+msgid "Hide for roles:"
+msgstr "Skrýt pro role:"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:26
+msgid "General"
+msgstr "Obecné"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:30
+msgid "System default"
+msgstr "Výchozí systému"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:32
+msgid "Basics"
+msgstr "Základní"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:33
+msgid "Enable the control"
+msgstr "Zapnout ovládací prvek"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:35 includes/admin/tabs/class-topjump-tab-general.php:45
+msgid "Panel theme"
+msgstr "Motiv panelu"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:36
+msgid "system / light / dark"
+msgstr "systémový / světlý / tmavý"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:40
+msgid "System"
+msgstr "Systémový"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:41
+msgid "Light"
+msgstr "Světlý"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:42
+msgid "Dark"
+msgstr "Tmavý"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:48
+msgid "Language"
+msgstr "Jazyk"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:49
+msgid "Show in WP-ADMIN"
+msgstr "Zobrazovat ve WP-ADMIN"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:49
+msgid "Also display the control in the dashboard. Only the exclusions for roles and logged-in users apply there."
+msgstr "Zobrazit ovládací prvek i v administraci. Platí tam jen vyloučení rolí a přihlášených uživatelů."
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:26 includes/admin/tabs/class-topjump-tab-icon.php:46
+msgid "Icon"
+msgstr "Ikona"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:41
+msgid "Choose image"
+msgstr "Vybrat obrázek"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:42
+msgid "Remove image"
+msgstr "Odstranit obrázek"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:47 includes/admin/tabs/class-topjump-tab-icon.php:47
+msgid "Icon style"
+msgstr "Styl ikony"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:47
+msgid "click a tile to choose"
+msgstr "vyberte kliknutím na dlaždici"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:48 includes/core/class-topjump-icons.php:35
+msgid "Custom image"
+msgstr "Vlastní obrázek"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:48
+msgid "from the Media Library"
+msgstr "z knihovny médií"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:49
+msgid "Icon size"
+msgstr "Velikost ikony"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:49
+msgid "percent of the control size"
+msgstr "procenta velikosti ovládacího prvku"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "Icon opacity"
+msgstr "Průhlednost ikony"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "independent from the control opacity"
+msgstr "nezávislá na průhlednosti ovládacího prvku"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "Icon offset"
+msgstr "Posun ikony"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "horizontal and vertical shift"
+msgstr "vodorovný a svislý posun"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:25 includes/admin/tabs/class-topjump-tab-position.php:65 includes/admin/tabs/class-topjump-tab-position.php:65
+msgid "Position"
+msgstr "Poloha"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:46
+msgid "top left"
+msgstr "vlevo nahoře"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:47
+msgid "top"
+msgstr "nahoře"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:48
+msgid "top right"
+msgstr "vpravo nahoře"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:49
+msgid "left"
+msgstr "vlevo"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:50
+msgid "right"
+msgstr "vpravo"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:51
+msgid "bottom left"
+msgstr "vlevo dole"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:52
+msgid "bottom"
+msgstr "dole"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:53
+msgid "bottom right"
+msgstr "vpravo dole"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:64
+msgid "Position and spacing"
+msgstr "Poloha a odsazení"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:66
+msgid "Horizontal margin"
+msgstr "Vodorovný odstup"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:66
+msgid "from the left / right edge"
+msgstr "od levého / pravého okraje"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:67
+msgid "Vertical margin"
+msgstr "Svislý odstup"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:67
+msgid "from the top / bottom edge"
+msgstr "od horního / dolního okraje"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "Link values"
+msgstr "Propojit hodnoty"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "the same margin horizontally and vertically (diagonally)"
+msgstr "stejný odstup vodorovně i svisle (po úhlopříčce)"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:71
+msgid "When it appears"
+msgstr "Kdy se zobrazí"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:73
+msgid "Mode"
+msgstr "Režim"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:78
+msgid "Always"
+msgstr "Vždy"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:79
+msgid "After scrolling x px"
+msgstr "Po posunutí o x px"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:80
+msgid "After scrolling x %"
+msgstr "Po posunutí o x %"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:87
+msgid "Threshold"
+msgstr "Práh"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:87
+msgid "how far to scroll before the control appears"
+msgstr "kolik je třeba posunout, aby se ovládací prvek zobrazil"
+
+#: includes/admin/tabs/class-topjump-tab-support.php:21
+msgid "Support"
+msgstr "Podpora"
+
+#: includes/admin/tabs/class-topjump-tab-support.php:26
+msgid "If you like what I do, please consider a small donation to support further development."
+msgstr "Pokud se vám líbí, co dělám, zvažte prosím malý příspěvek na podporu dalšího vývoje."
+
+#: includes/admin/tabs/class-topjump-tab-support.php:30
+msgid "Support the author on buycoffee.to"
+msgstr "Podpořte autora na buycoffee.to"
+
+#: includes/admin/tabs/class-topjump-tab-support.php:33
+msgid "Support the author via Revolut"
+msgstr "Podpořte autora přes Revolut"
+
+#: includes/admin/tabs/class-topjump-tab-support.php:36
+msgid "Thank you!"
+msgstr "Děkuji!"
+
+#: includes/core/class-topjump-icons.php:28
+msgid "Chevron"
+msgstr "Chevron"
+
+#: includes/core/class-topjump-icons.php:29
+msgid "Arrow"
+msgstr "Šipka"
+
+#: includes/core/class-topjump-icons.php:30
+msgid "Arrow with bar"
+msgstr "Šipka s čárou"
+
+#: includes/core/class-topjump-icons.php:32
+msgid "Thin"
+msgstr "Tenká"
+
+#: includes/core/class-topjump-icons.php:33
+msgid "Triangle"
+msgstr "Trojúhelník"
+
+#: includes/core/class-topjump-icons.php:34
+msgid "In a circle"
+msgstr "V kruhu"
+
+#: templates/admin/page.php:31
+msgid "This screen requires JavaScript."
+msgstr "Tato obrazovka vyžaduje JavaScript."
+
+#: templates/admin/page.php:34
+msgid "Settings tabs"
+msgstr "Karty nastavení"
+
+#: templates/admin/preview.php:17
+msgid "Live preview"
+msgstr "Náhled naživo"
+
+#: templates/admin/preview.php:21
+msgid "Preview"
+msgstr "Náhled"
+
+#: templates/admin/preview.php:25
+msgid "Page preview"
+msgstr "Náhled stránky"
+
+#: templates/admin/preview.php:46
+msgid "Scroll:"
+msgstr "Posun:"
+
+#: templates/admin/preview.php:51
+msgid "An illustrative preview. The control appears after scrolling past the threshold; clicking it scrolls to the chosen target."
+msgstr "Ilustrativní náhled. Ovládací prvek se zobrazí po posunu za práh; kliknutím se přejde na zvolený cíl."
+
+#: topjump.php:70
+msgid "Settings"
+msgstr "Nastavení"

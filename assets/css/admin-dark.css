@@ -1,0 +1,100 @@
+/* TopJump settings screen, dark theme.
+ * Active for the .is-dark panel class (server side) and for html.topjump-dark, which a tiny inline script in <head>
+ * sets before the first paint (also for the "system" theme), so there is no light flash. */
+
+html.topjump-dark,
+html.topjump-dark body.topjump-page,
+html.topjump-dark #wpwrap,
+html.topjump-dark #wpcontent,
+html.topjump-dark #wpbody-content,
+html.topjump-dark #wpfooter {
+	background-color: #101317;
+	color: #e6e8ea;
+}
+
+html.topjump-dark #wpfooter a {
+	color: #9aa3ab;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) {
+	--tja-card: #1b1f24;
+	--tja-bg: #101317;
+	--tja-text: #e6e8ea;
+	--tja-muted: #9aa3ab;
+	--tja-border: #3a4048;
+	--tja-accent: #4f94d4;
+	--tja-soft: #23282e;
+	color-scheme: dark;
+}
+
+/* Form controls: explicit colours for the value, the list and the placeholder. */
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) :is(input[type="text"], input[type="number"], textarea, select) {
+	border-color: #3a4048;
+	background-color: #1b1f24;
+	color: #e6e8ea;
+	color-scheme: dark;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) select {
+	background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='M5 6l5 5 5-5 2 1-7 7-7-7z' fill='%23e6e8ea'/%3E%3C/svg%3E");
+	background-position: right 5px top 55%;
+	background-repeat: no-repeat;
+	background-size: 16px 16px;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) option {
+	background-color: #1b1f24;
+	color: #e6e8ea;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) ::placeholder {
+	color: #7d8790;
+	opacity: 1;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) :is(input, select, textarea):disabled {
+	color: #7d8790;
+	-webkit-text-fill-color: #7d8790;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) :is(input, select, textarea):focus {
+	border-color: var(--tja-accent);
+	box-shadow: 0 0 0 1px var(--tja-accent);
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) .tja-ov-b {
+	color: #f0c040;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) .button {
+	border-color: #3a4048;
+	background: #23282e;
+	color: #e6e8ea;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) .button:hover {
+	background: #2c3338;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) .button.tja-danger {
+	border-color: var(--tja-err);
+	background: var(--tja-err);
+	color: #fff;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) .tja-donation-box img {
+	filter: brightness(9);
+	transition: filter 0.2s ease;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) .tja-donation-box img:hover {
+	filter: brightness(4);
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) :is(.tja-seg button[aria-checked="true"], .tja-pos button[aria-checked="true"]) {
+	color: #fff;
+}
+
+:is(.tja-app.is-dark, html.topjump-dark .tja-app) .tja-icogrid button[aria-checked="true"] {
+	color: var(--tja-accent);
+}

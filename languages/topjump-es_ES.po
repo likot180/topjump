@@ -1,0 +1,948 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: TopJump 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: includes/admin/class-topjump-admin-assets.php:114
+msgid "Saving…"
+msgstr "Guardando…"
+
+#: includes/admin/class-topjump-admin-assets.php:115 templates/admin/page.php:26
+msgid "Saved"
+msgstr "Guardado"
+
+#: includes/admin/class-topjump-admin-assets.php:116 templates/admin/page.php:26
+msgid "Error – retry"
+msgstr "Error – reintentar"
+
+#: includes/admin/class-topjump-admin-assets.php:117
+msgid "You have unsaved changes."
+msgstr "Tienes cambios sin guardar."
+
+#: includes/admin/class-topjump-admin-assets.php:118 includes/admin/class-topjump-fields.php:272 includes/admin/tabs/class-topjump-tab-devices.php:30
+msgid "PC"
+msgstr "PC"
+
+#: includes/admin/class-topjump-admin-assets.php:119 includes/admin/class-topjump-fields.php:273 includes/admin/tabs/class-topjump-tab-devices.php:32
+msgid "Tablet"
+msgstr "Tableta"
+
+#: includes/admin/class-topjump-admin-assets.php:120 includes/admin/class-topjump-fields.php:274 includes/admin/tabs/class-topjump-tab-devices.php:33
+msgid "Phone"
+msgstr "Teléfono"
+
+#: includes/admin/class-topjump-admin-assets.php:122
+#, php-format
+msgid "%s: use PC settings"
+msgstr "%s: usar los ajustes del PC"
+
+#: includes/admin/class-topjump-admin-assets.php:123
+msgid "These are the PC settings. Turn the switch off to set this device separately."
+msgstr "Estos son los ajustes del PC. Desactiva el interruptor para configurar este dispositivo por separado."
+
+#: includes/admin/class-topjump-admin-assets.php:124 includes/admin/class-topjump-fields.php:295
+msgid "Fields marked \"overridden\" differ from the PC settings."
+msgstr "Los campos marcados como «reemplazado» difieren de los ajustes del PC."
+
+#: includes/admin/class-topjump-admin-assets.php:125
+msgid "Restore this section to defaults?"
+msgstr "¿Restaurar esta sección a los valores predeterminados?"
+
+#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:111 includes/frontend/class-topjump-frontend.php:113
+msgid "To top"
+msgstr "Ir arriba"
+
+#: includes/admin/class-topjump-admin-assets.php:128
+#, php-format
+msgid "Limited to %s so the icon stays inside the control."
+msgstr "Limitado a %s para que el icono quede dentro del control."
+
+#: includes/admin/class-topjump-admin-assets.php:129
+msgid "Use the PC settings in this section?"
+msgstr "¿Usar los ajustes de PC en esta sección?"
+
+#: includes/admin/class-topjump-admin-assets.php:131
+#, php-format
+msgid "Overrides of the section \"%1$s\" will be removed for the device: %2$s, and the PC settings will be used. Other sections will not change."
+msgstr "Se eliminarán las personalizaciones de la sección «%1$s» para el dispositivo: %2$s y se usarán los ajustes de PC. Las demás secciones no cambiarán."
+
+#: includes/admin/class-topjump-admin-assets.php:133
+#, php-format
+msgid "The default values of the section \"%s\" will be restored. Other sections will not change."
+msgstr "Se restaurarán los valores predeterminados de la sección «%s». Las demás secciones no cambiarán."
+
+#: includes/admin/class-topjump-admin-assets.php:135
+#, php-format
+msgid "The default values of the section \"%1$s\" will be restored for the device: %2$s. Other sections will not change."
+msgstr "Se restaurarán los valores predeterminados de la sección «%1$s» para el dispositivo: %2$s. Las demás secciones no cambiarán."
+
+#: includes/admin/class-topjump-admin-assets.php:136
+msgid "Restore all settings to defaults?"
+msgstr "¿Restaurar todos los ajustes a los valores predeterminados?"
+
+#: includes/admin/class-topjump-admin-assets.php:137
+msgid "The default values of all settings on all tabs (PC, tablet and phone) will be restored."
+msgstr "Se restaurarán los valores predeterminados de todos los ajustes en todas las pestañas (PC, tableta y teléfono)."
+
+#: includes/admin/class-topjump-admin-assets.php:138 templates/admin/dialog.php:19
+msgid "This cannot be undone."
+msgstr "Esta acción no se puede deshacer."
+
+#: includes/admin/class-topjump-admin-assets.php:139 templates/admin/dialog.php:21
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: includes/admin/class-topjump-admin-assets.php:140 includes/admin/class-topjump-fields.php:249 includes/admin/tabs/class-topjump-tab-advanced.php:54
+msgid "Restore defaults"
+msgstr "Restaurar valores predeterminados"
+
+#: includes/admin/class-topjump-admin-assets.php:141
+msgid "Choose an icon image"
+msgstr "Elegir una imagen para el icono"
+
+#: includes/admin/class-topjump-admin-assets.php:142
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+#: includes/admin/class-topjump-admin-assets.php:143
+msgid "No image selected"
+msgstr "Ninguna imagen seleccionada"
+
+#: includes/admin/class-topjump-admin-assets.php:144
+msgid "The control is turned off on this device."
+msgstr "El control está desactivado en este dispositivo."
+
+#: includes/admin/class-topjump-admin-assets.php:145
+msgid "always visible"
+msgstr "siempre visible"
+
+#: includes/admin/class-topjump-admin-assets.php:147
+#, php-format
+msgid "threshold: %s"
+msgstr "umbral: %s"
+
+#: includes/admin/class-topjump-admin-assets.php:148
+msgid "Pause"
+msgstr "Pausa"
+
+#: includes/admin/class-topjump-admin-assets.php:149 templates/admin/preview.php:49
+msgid "Play"
+msgstr "Reproducir"
+
+#: includes/admin/class-topjump-admin-assets.php:150
+msgid "no effect at this position"
+msgstr "no tiene efecto en esta posición"
+
+#: includes/admin/class-topjump-admin-assets.php:151 templates/admin/preview.php:41 templates/button.php:17
+msgid "Back to top"
+msgstr "Volver arriba"
+
+#: includes/admin/class-topjump-admin-assets.php:152
+msgid "tap to expand"
+msgstr "toca para expandir"
+
+#: includes/admin/class-topjump-admin-assets.php:153
+msgid "tap to collapse"
+msgstr "toca para contraer"
+
+#: includes/admin/class-topjump-admin-page.php:53 includes/admin/class-topjump-admin-page.php:54 templates/admin/page.php:23
+msgid "TopJump"
+msgstr "TopJump"
+
+#: includes/admin/class-topjump-admin-page.php:120
+msgid "You do not have permission to access this page."
+msgstr "No tienes permiso para acceder a esta página."
+
+#: includes/admin/class-topjump-fields.php:156
+msgid "overridden"
+msgstr "reemplazado"
+
+#: includes/admin/class-topjump-fields.php:157
+msgid "restore from PC"
+msgstr "restaurar desde el PC"
+
+#: includes/admin/class-topjump-fields.php:215
+msgid "Unit"
+msgstr "Unidad"
+
+#: includes/admin/class-topjump-fields.php:215
+msgid "Style"
+msgstr "Estilo"
+
+#: includes/admin/class-topjump-fields.php:217
+msgid "Color"
+msgstr "Color"
+
+#: includes/admin/class-topjump-fields.php:219
+msgid "Enabled"
+msgstr "Activado"
+
+#: includes/admin/class-topjump-fields.php:221
+msgid "Slider"
+msgstr "Control deslizante"
+
+#: includes/admin/class-topjump-fields.php:221 includes/admin/class-topjump-fields.php:227
+msgid "Value"
+msgstr "Valor"
+
+#: includes/admin/class-topjump-fields.php:248
+#, php-format
+msgid "Restore defaults: %s"
+msgstr "Restaurar valores predeterminados: %s"
+
+#: includes/admin/class-topjump-fields.php:277
+msgid "Device"
+msgstr "Dispositivo"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:25
+msgid "Advanced"
+msgstr "Avanzado"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:29 includes/admin/tabs/class-topjump-tab-advanced.php:30
+msgid "Custom CSS"
+msgstr "CSS personalizado"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:31
+msgid "Markup, @import, expression(), javascript: and url() with unsafe addresses are removed automatically. The button has the class .topjump."
+msgstr "Las etiquetas, @import, expression(), javascript: y url() con direcciones no seguras se eliminan automáticamente. El botón tiene la clase .topjump."
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:34
+msgid "Script and selectors"
+msgstr "Script y selectores"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:36
+msgid "Script loading"
+msgstr "Carga del script"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:37
+msgid "defer and async do not block rendering"
+msgstr "defer y async no bloquean el renderizado"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:41
+msgid "Deferred (defer)"
+msgstr "Diferido (defer)"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:42
+msgid "Asynchronous (async)"
+msgstr "Asíncrono (async)"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:43
+msgid "Standard (in the footer)"
+msgstr "Estándar (en el pie de página)"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:50
+msgid "Content selector"
+msgstr "Selector de contenido"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:50
+msgid "CSS selectors for the \"start of content\" click target; the first match is used"
+msgstr "Selectores CSS para el destino «inicio del contenido»; se usa la primera coincidencia"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:53
+msgid "Reset"
+msgstr "Restablecer"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:54
+msgid "Restore all defaults"
+msgstr "Restaurar todos los valores predeterminados"
+
+#: includes/admin/tabs/class-topjump-tab-advanced.php:54
+msgid "PC, tablet, phone and all other tabs"
+msgstr "PC, tableta, teléfono y el resto de pestañas"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:27
+msgid "Appearance"
+msgstr "Apariencia"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:35
+msgid "Classic"
+msgstr "Clásico"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:36
+msgid "Minimal"
+msgstr "Mínimo"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:37
+msgid "Pill"
+msgstr "Píldora"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:38
+msgid "Contrast"
+msgstr "Contraste"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:39 includes/admin/tabs/class-topjump-tab-appearance.php:71
+msgid "Gradient"
+msgstr "Degradado"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:42 includes/admin/tabs/class-topjump-tab-appearance.php:59
+msgid "Presets"
+msgstr "Preajustes"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:63
+msgid "Size and shape"
+msgstr "Tamaño y forma"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:64
+msgid "Control size"
+msgstr "Tamaño del control"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:65
+msgid "Corner rounding"
+msgstr "Redondeo de esquinas"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:65
+msgid "0 % = square, 50 % = circle"
+msgstr "0 % = cuadrado, 50 % = círculo"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:66
+msgid "Control opacity"
+msgstr "Opacidad del control"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:66
+msgid "100 % = fully visible"
+msgstr "100 % = totalmente visible"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:69
+msgid "Colors"
+msgstr "Colores"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:70
+msgid "Control background color"
+msgstr "Color de fondo del control"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:71
+msgid "instead of a single background color"
+msgstr "en lugar de un solo color de fondo"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:72
+msgid "Second gradient color"
+msgstr "Segundo color del degradado"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:73
+msgid "Gradient angle"
+msgstr "Ángulo del degradado"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:74
+msgid "Arrow color"
+msgstr "Color de la flecha"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:77
+msgid "Border and shadows"
+msgstr "Borde y sombras"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:81
+msgid "Solid"
+msgstr "Sólida"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:82
+msgid "Dashed"
+msgstr "Discontinua"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:83
+msgid "Dotted"
+msgstr "Punteada"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:84 includes/core/class-topjump-icons.php:31
+msgid "Double"
+msgstr "Doble"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:87
+msgid "Border"
+msgstr "Borde"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:87
+msgid "width, style and color"
+msgstr "grosor, estilo y color"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:88
+msgid "Outer shadow"
+msgstr "Sombra exterior"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:88 includes/admin/tabs/class-topjump-tab-appearance.php:91
+msgid "color and blur"
+msgstr "color y desenfoque"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:89
+msgid "Shadow thickness"
+msgstr "Grosor de la sombra"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:89
+msgid "how far the shadow extends"
+msgstr "hasta dónde se extiende la sombra"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:90
+msgid "Shadow position"
+msgstr "Posición de la sombra"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:90 includes/admin/tabs/class-topjump-tab-appearance.php:92
+msgid "horizontal and vertical offset"
+msgstr "desplazamiento horizontal y vertical"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:91
+msgid "Inner shadow"
+msgstr "Sombra interior"
+
+#: includes/admin/tabs/class-topjump-tab-appearance.php:92
+msgid "Inner shadow position"
+msgstr "Posición de la sombra interior"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:25
+msgid "Behavior"
+msgstr "Comportamiento"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:31
+msgid "Animations and hiding"
+msgstr "Animaciones y ocultación"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:33
+msgid "Appearing animation"
+msgstr "Animación de aparición"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:102
+msgid "None"
+msgstr "Ninguna"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:39
+msgid "Fade"
+msgstr "Desvanecer"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:40
+msgid "Fade + slide"
+msgstr "Desvanecer + deslizar"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:41
+msgid "Zoom"
+msgstr "Zoom"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:48
+msgid "Animation time"
+msgstr "Duración de la animación"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:49
+msgid "Auto-hide"
+msgstr "Ocultar automáticamente"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:49
+msgid "scrolling shows the control again; it never hides under the pointer or focus"
+msgstr "el desplazamiento vuelve a mostrar el control; nunca se oculta bajo el puntero o con el foco"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:49
+msgid "after"
+msgstr "después de"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:51
+msgid "Scroll speed"
+msgstr "Velocidad de desplazamiento"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:56
+msgid "Smooth"
+msgstr "Suave"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:57
+msgid "Fast"
+msgstr "Rápido"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:58
+msgid "Short"
+msgstr "Corto"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:59
+msgid "Instant"
+msgstr "Instantáneo"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:67
+msgid "Click target"
+msgstr "Destino del clic"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:72
+msgid "Top of the page"
+msgstr "Parte superior de la página"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:73
+msgid "Start of content (below the header)"
+msgstr "Inicio del contenido (bajo la cabecera)"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:74
+msgid "Previous block / paragraph"
+msgstr "Bloque / párrafo anterior"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:81
+msgid "Offset"
+msgstr "Desplazamiento"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:81
+msgid "space for a sticky header"
+msgstr "espacio para una cabecera fija"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:84
+msgid "On hover"
+msgstr "Al pasar el cursor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:85
+msgid "How the control looks when the pointer is over it (on a phone: after a tap)."
+msgstr "Aspecto del control cuando el puntero está encima (en el teléfono: tras un toque)."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:86
+msgid "Background color on hover"
+msgstr "Color de fondo al pasar el cursor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:87
+msgid "Control enlargement on hover"
+msgstr "Ampliación del control al pasar el cursor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:87
+msgid "100 % = no size change"
+msgstr "100 % = sin cambio de tamaño"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:87
+msgid "Not available while the control expands on hover."
+msgstr "No disponible mientras el control se expande al pasar el cursor."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:88
+msgid "Icon enlargement on hover"
+msgstr "Ampliación del icono al pasar el cursor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:88
+msgid "100 % = no size change; the icon always stays inside the control"
+msgstr "100 % = sin cambio de tamaño; el icono siempre queda dentro del control"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Different opacity on hover"
+msgstr "Opacidad distinta al pasar el cursor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "The control and the icon change their opacity smoothly while the pointer is over them."
+msgstr "El control y el icono cambian su opacidad suavemente mientras el puntero está sobre ellos."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+msgid "Control opacity on hover"
+msgstr "Opacidad del control al pasar el cursor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
+msgid "Icon opacity on hover"
+msgstr "Opacidad del icono al pasar el cursor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:95 includes/admin/tabs/class-topjump-tab-behavior.php:97
+msgid "Label on hover"
+msgstr "Etiqueta al pasar el cursor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:98
+msgid "A short text while the pointer is over the control or it has keyboard focus. It is not shown on touch screens."
+msgstr "Un texto breve mientras el puntero está sobre el control o tiene el foco del teclado. No se muestra en pantallas táctiles."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:103
+msgid "Tooltip"
+msgstr "Información emergente"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:104
+msgid "Control expands"
+msgstr "El control se expande"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+msgid "Label text"
+msgstr "Texto de la etiqueta"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+msgid "up to 60 characters; empty = default text"
+msgstr "hasta 60 caracteres; vacío = texto predeterminado"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:25
+msgid "Devices"
+msgstr "Dispositivos"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:29
+msgid "Where the control is displayed"
+msgstr "Dónde se muestra el control"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:31
+msgid "Separate tablet settings"
+msgstr "Ajustes independientes para la tableta"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:31
+msgid "When off, tablets use the PC settings."
+msgstr "Si está desactivado, las tabletas usan los ajustes del PC."
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:36
+msgid "Screen widths for tablet and phone"
+msgstr "Anchos de pantalla para tableta y teléfono"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:37
+msgid "The plugin recognizes the device by the width of the browser window. A narrower screen than the given value uses the tablet or phone settings instead of the PC settings."
+msgstr "El plugin reconoce el dispositivo por el ancho de la ventana del navegador. Una pantalla más estrecha que el valor indicado usa los ajustes de la tableta o del teléfono en lugar de los del PC."
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:38
+msgid "Tablet: screen up to"
+msgstr "Tableta: pantalla hasta"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:38
+msgid "wider = PC settings"
+msgstr "más ancho = ajustes del PC"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:39
+msgid "Phone: screen up to"
+msgstr "Teléfono: pantalla hasta"
+
+#: includes/admin/tabs/class-topjump-tab-devices.php:39
+msgid "narrower = phone settings"
+msgstr "más estrecho = ajustes del teléfono"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:26
+msgid "Exclusions"
+msgstr "Exclusiones"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:61
+msgid "A switched-on option means: the control is NOT displayed on these pages."
+msgstr "Una opción activada significa: el control NO se muestra en estas páginas."
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:63
+msgid "Special pages"
+msgstr "Páginas especiales"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:66
+msgid "Home page"
+msgstr "Página de inicio"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:67
+msgid "Posts page (blog)"
+msgstr "Página de entradas (blog)"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:68
+msgid "Search results"
+msgstr "Resultados de búsqueda"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:69
+msgid "404 error page"
+msgstr "Página de error 404"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:103
+msgid "Content types"
+msgstr "Tipos de contenido"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:107
+msgid "Archives and taxonomies"
+msgstr "Archivos y taxonomías"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:110
+msgid "All archives"
+msgstr "Todos los archivos"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:111
+msgid "Categories"
+msgstr "Categorías"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:112
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:113
+msgid "Authors"
+msgstr "Autores"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:118
+msgid "Selected addresses"
+msgstr "Direcciones seleccionadas"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:119
+msgid "ID list"
+msgstr "Lista de ID"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:119
+msgid "posts and pages, comma separated"
+msgstr "entradas y páginas, separadas por comas"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:120
+msgid "URL patterns"
+msgstr "Patrones de URL"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:120
+msgid "one per line, * = any string"
+msgstr "uno por línea, * = cualquier cadena"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:135
+msgid "Users"
+msgstr "Usuarios"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:136
+msgid "Hide for logged-in users"
+msgstr "Ocultar para usuarios conectados"
+
+#: includes/admin/tabs/class-topjump-tab-exclusions.php:137
+msgid "Hide for roles:"
+msgstr "Ocultar para los roles:"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:26
+msgid "General"
+msgstr "General"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:30
+msgid "System default"
+msgstr "Predeterminado del sistema"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:32
+msgid "Basics"
+msgstr "Básico"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:33
+msgid "Enable the control"
+msgstr "Activar el control"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:35 includes/admin/tabs/class-topjump-tab-general.php:45
+msgid "Panel theme"
+msgstr "Tema del panel"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:36
+msgid "system / light / dark"
+msgstr "sistema / claro / oscuro"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:40
+msgid "System"
+msgstr "Sistema"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:41
+msgid "Light"
+msgstr "Claro"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:42
+msgid "Dark"
+msgstr "Oscuro"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:48
+msgid "Language"
+msgstr "Idioma"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:49
+msgid "Show in WP-ADMIN"
+msgstr "Mostrar en WP-ADMIN"
+
+#: includes/admin/tabs/class-topjump-tab-general.php:49
+msgid "Also display the control in the dashboard. Only the exclusions for roles and logged-in users apply there."
+msgstr "Mostrar también el control en el escritorio. Allí solo se aplican las exclusiones de roles y de usuarios conectados."
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:26 includes/admin/tabs/class-topjump-tab-icon.php:46
+msgid "Icon"
+msgstr "Icono"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:41
+msgid "Choose image"
+msgstr "Elegir imagen"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:42
+msgid "Remove image"
+msgstr "Quitar imagen"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:47 includes/admin/tabs/class-topjump-tab-icon.php:47
+msgid "Icon style"
+msgstr "Estilo del icono"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:47
+msgid "click a tile to choose"
+msgstr "haz clic en un icono para elegir"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:48 includes/core/class-topjump-icons.php:35
+msgid "Custom image"
+msgstr "Imagen personalizada"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:48
+msgid "from the Media Library"
+msgstr "de la biblioteca de medios"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:49
+msgid "Icon size"
+msgstr "Tamaño del icono"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:49
+msgid "percent of the control size"
+msgstr "porcentaje del tamaño del control"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "Icon opacity"
+msgstr "Opacidad del icono"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "independent from the control opacity"
+msgstr "independiente de la opacidad del control"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "Icon offset"
+msgstr "Desplazamiento del icono"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "horizontal and vertical shift"
+msgstr "desplazamiento horizontal y vertical"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:25 includes/admin/tabs/class-topjump-tab-position.php:65 includes/admin/tabs/class-topjump-tab-position.php:65
+msgid "Position"
+msgstr "Posición"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:46
+msgid "top left"
+msgstr "arriba a la izquierda"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:47
+msgid "top"
+msgstr "arriba"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:48
+msgid "top right"
+msgstr "arriba a la derecha"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:49
+msgid "left"
+msgstr "izquierda"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:50
+msgid "right"
+msgstr "derecha"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:51
+msgid "bottom left"
+msgstr "abajo a la izquierda"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:52
+msgid "bottom"
+msgstr "abajo"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:53
+msgid "bottom right"
+msgstr "abajo a la derecha"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:64
+msgid "Position and spacing"
+msgstr "Posición y espaciado"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:66
+msgid "Horizontal margin"
+msgstr "Margen horizontal"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:66
+msgid "from the left / right edge"
+msgstr "desde el borde izquierdo / derecho"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:67
+msgid "Vertical margin"
+msgstr "Margen vertical"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:67
+msgid "from the top / bottom edge"
+msgstr "desde el borde superior / inferior"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "Link values"
+msgstr "Vincular valores"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "the same margin horizontally and vertically (diagonally)"
+msgstr "el mismo margen en horizontal y vertical (en diagonal)"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:71
+msgid "When it appears"
+msgstr "Cuándo aparece"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:73
+msgid "Mode"
+msgstr "Modo"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:78
+msgid "Always"
+msgstr "Siempre"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:79
+msgid "After scrolling x px"
+msgstr "Tras desplazar x px"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:80
+msgid "After scrolling x %"
+msgstr "Tras desplazar x %"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:87
+msgid "Threshold"
+msgstr "Umbral"
+
+#: includes/admin/tabs/class-topjump-tab-position.php:87
+msgid "how far to scroll before the control appears"
+msgstr "cuánto hay que desplazarse para que aparezca el control"
+
+#: includes/admin/tabs/class-topjump-tab-support.php:21
+msgid "Support"
+msgstr "Apoyo"
+
+#: includes/admin/tabs/class-topjump-tab-support.php:26
+msgid "If you like what I do, please consider a small donation to support further development."
+msgstr "Si te gusta lo que hago, considera hacer una pequeña donación para apoyar el desarrollo futuro."
+
+#: includes/admin/tabs/class-topjump-tab-support.php:30
+msgid "Support the author on buycoffee.to"
+msgstr "Apoya al autor en buycoffee.to"
+
+#: includes/admin/tabs/class-topjump-tab-support.php:33
+msgid "Support the author via Revolut"
+msgstr "Apoya al autor mediante Revolut"
+
+#: includes/admin/tabs/class-topjump-tab-support.php:36
+msgid "Thank you!"
+msgstr "¡Gracias!"
+
+#: includes/core/class-topjump-icons.php:28
+msgid "Chevron"
+msgstr "Chevron"
+
+#: includes/core/class-topjump-icons.php:29
+msgid "Arrow"
+msgstr "Flecha"
+
+#: includes/core/class-topjump-icons.php:30
+msgid "Arrow with bar"
+msgstr "Flecha con barra"
+
+#: includes/core/class-topjump-icons.php:32
+msgid "Thin"
+msgstr "Fina"
+
+#: includes/core/class-topjump-icons.php:33
+msgid "Triangle"
+msgstr "Triángulo"
+
+#: includes/core/class-topjump-icons.php:34
+msgid "In a circle"
+msgstr "En un círculo"
+
+#: templates/admin/page.php:31
+msgid "This screen requires JavaScript."
+msgstr "Esta pantalla requiere JavaScript."
+
+#: templates/admin/page.php:34
+msgid "Settings tabs"
+msgstr "Pestañas de ajustes"
+
+#: templates/admin/preview.php:17
+msgid "Live preview"
+msgstr "Vista previa en vivo"
+
+#: templates/admin/preview.php:21
+msgid "Preview"
+msgstr "Vista previa"
+
+#: templates/admin/preview.php:25
+msgid "Page preview"
+msgstr "Vista previa de la página"
+
+#: templates/admin/preview.php:46
+msgid "Scroll:"
+msgstr "Desplazar:"
+
+#: templates/admin/preview.php:51
+msgid "An illustrative preview. The control appears after scrolling past the threshold; clicking it scrolls to the chosen target."
+msgstr "Una vista previa ilustrativa. El control aparece al superar el umbral de desplazamiento; al hacer clic se desplaza al destino elegido."
+
+#: topjump.php:70
+msgid "Settings"
+msgstr "Ajustes"

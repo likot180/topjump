@@ -1,0 +1,95 @@
+/*
+ * Optional TopJump tooltip. Loaded only when the tooltip is turned on. Placement comes from the --tj-tip-* custom
+ * properties printed per device (see Css_Builder::tip_vars()); logical properties keep it correct in RTL.
+ */
+
+.topjump__tip {
+	position: absolute;
+	z-index: 1;
+	inset-block: var(--tj-tip-bs, auto) var(--tj-tip-be, calc(100% + 8px));
+	inset-inline: var(--tj-tip-is, 0) var(--tj-tip-ie, 0);
+	margin-inline: var(--tj-tip-mi, auto);
+	margin-block: var(--tj-tip-mb, 0);
+	box-sizing: border-box;
+	width: max-content;
+	height: max-content;
+	max-width: var(--tj-tip-max, min(16rem, calc(100vw - 16px)));
+	padding: 6px 10px;
+	border-radius: 4px;
+	background: #1d2327;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+	color: #fff;
+	font: 400 13px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif;
+	letter-spacing: normal;
+	text-align: center;
+	text-transform: none;
+	overflow-wrap: anywhere;
+	translate: var(--tj-tip-tx, 0) 0;
+	/* Counter-scale: the control grows on hover, the tooltip keeps its size (origin = the edge facing the control). */
+	scale: calc(1 / var(--tj-hsx, 1));
+	transform-origin: var(--tj-tip-ox, 50%) var(--tj-tip-oy, 50%);
+	pointer-events: none;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.15s ease, visibility 0s linear 0.15s;
+}
+
+/* The horizontal shift used for centring mirrors in right-to-left pages. */
+.topjump__tip:dir(rtl) {
+	translate: calc(-1 * var(--tj-tip-tx, 0)) 0;
+	transform-origin: calc(100% - var(--tj-tip-ox, 50%)) var(--tj-tip-oy, 50%);
+}
+
+/* Registered so that it can be transitioned (frontend.css lists it next to scale with the same time and easing): the tooltip then
+   counter-scales and keeps its gap in step with the control for the whole hover transition. Browsers without @property jump at once. */
+@property --tj-hsx {
+	syntax: '<number>';
+	inherits: true;
+	initial-value: 1;
+}
+
+/* The hover scale of the control, as seen by the tooltip (see .topjump:hover in frontend.css). */
+.topjump:hover,
+.topjump:focus-visible {
+	--tj-hsx: var(--tj-hs, 1.08);
+}
+
+/* Hover only where a pointer can hover; keyboard focus shows it everywhere a keyboard is used. */
+@media (hover: hover) {
+	.topjump.is-visible:hover:not(.tj-tip-off) .topjump__tip {
+		opacity: 1;
+		visibility: visible;
+		transition-delay: 0.2s, 0.2s;
+	}
+}
+
+.topjump.is-visible:focus-visible:not(.tj-tip-off) .topjump__tip {
+	opacity: 1;
+	visibility: visible;
+	transition-delay: 0s;
+}
+
+/* Touch screens have no hover: no tooltip. */
+@media (hover: none) {
+	.topjump__tip {
+		display: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.topjump__tip {
+		transition: none;
+	}
+
+	/* The control does not scale then, so there is nothing to compensate. */
+	.topjump:hover,
+	.topjump:focus-visible {
+		--tj-hsx: 1;
+	}
+}
+
+@media print {
+	.topjump__tip {
+		display: none !important;
+	}
+}

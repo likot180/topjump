@@ -1,0 +1,989 @@
+/* TopJump settings screen (light theme; the dark theme lives in admin-dark.css). */
+
+.tja-app {
+	--tja-card: #fff;
+	--tja-bg: #f0f0f1;
+	--tja-text: #1d2327;
+	--tja-muted: #646970;
+	--tja-border: #c3c4c7;
+	--tja-accent: #2271b1;
+	--tja-accent-t: #fff;
+	--tja-soft: #f6f7f7;
+	--tja-ok: #00a32a;
+	--tja-err: #d63638;
+	color: var(--tja-text);
+}
+
+.tja-app *,
+.tja-app *::before,
+.tja-app *::after {
+	box-sizing: border-box;
+}
+
+/* ---------- header ---------- */
+.tja-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin: 8px 0 14px;
+}
+
+.tja-app h1 {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0;
+	padding: 0;
+	font-size: 23px;
+	font-weight: 500;
+	color: var(--tja-text);
+}
+
+.tja-logo {
+	width: 30px;
+	height: 30px;
+	display: block;
+}
+
+.tja-tools {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.tja-save {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-width: 118px;
+	padding: 3px 12px;
+	border: 1px solid var(--tja-border);
+	border-radius: 12px;
+	background: var(--tja-soft);
+	font-size: 12px;
+}
+
+.tja-save i {
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--tja-ok);
+}
+
+.tja-save.is-busy i {
+	background: #dba617;
+	animation: tja-pulse 0.6s infinite alternate;
+}
+
+.tja-save.is-error i {
+	background: var(--tja-err);
+}
+
+@keyframes tja-pulse {
+	to { opacity: 0.3; }
+}
+
+/* ---------- tabs: one row, horizontal scroll without scrollbars, edge fades ---------- */
+.tja-tabswrap {
+	position: relative;
+	margin: 0 0 14px;
+}
+
+.tja-tabs.health-check-tabs-wrapper {
+	display: flex;
+	flex-wrap: nowrap;
+	margin: 0;
+	border: 0;
+	box-shadow: inset 0 -1px 0 var(--tja-border);
+	overflow-x: auto;
+	overflow-y: hidden;
+	white-space: nowrap;
+	scrollbar-width: none;
+	-ms-overflow-style: none;
+	overscroll-behavior-x: contain;
+}
+
+.tja-tabs::-webkit-scrollbar {
+	display: none;
+	width: 0;
+	height: 0;
+}
+
+.tja-app .health-check-tab {
+	flex: none;
+	margin: 0;
+	padding: 9px 16px;
+	border-radius: 3px 3px 0 0;
+	border-bottom: 3px solid transparent;
+	color: var(--tja-muted);
+	font-weight: 500;
+	line-height: 1.5;
+	text-decoration: none;
+	white-space: nowrap;
+	box-shadow: none;
+}
+
+.tja-app .health-check-tab:hover {
+	color: var(--tja-text);
+}
+
+.tja-app .health-check-tab.active,
+.tja-app .health-check-tab[aria-current="page"] {
+	border-bottom-color: var(--tja-accent);
+	color: var(--tja-text);
+	font-weight: 600;
+}
+
+.tja-app .health-check-tab:focus:not(:focus-visible) {
+	outline: none;
+	box-shadow: none;
+}
+
+.tja-app .health-check-tab:focus-visible {
+	outline: 2px solid var(--tja-accent);
+	outline-offset: -2px;
+	box-shadow: none;
+}
+
+.tja-tabswrap::before,
+.tja-tabswrap::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	z-index: 2;
+	width: 32px;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s;
+}
+
+.tja-tabswrap::before {
+	left: 0;
+	background: linear-gradient(90deg, var(--tja-bg), transparent);
+}
+
+.tja-tabswrap::after {
+	right: 0;
+	background: linear-gradient(270deg, var(--tja-bg), transparent);
+}
+
+.tja-tabswrap.fade-l::before,
+.tja-tabswrap.fade-r::after {
+	opacity: 1;
+}
+
+/* ---------- layout: fields | sticky preview ---------- */
+.tja-cols {
+	display: grid;
+	grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+	gap: 16px;
+	align-items: start;
+}
+
+.tja-pvwrap {
+	position: sticky;
+	top: 44px;
+}
+
+.tja-drawerbar {
+	display: none;
+}
+
+.tja-pane[hidden] {
+	display: none;
+}
+
+/* ---------- cards and rows ---------- */
+.tja-card {
+	margin-bottom: 12px;
+	border: 1px solid var(--tja-border);
+	border-radius: 6px;
+	background: var(--tja-card);
+}
+
+.tja-card h3 {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 10px 14px;
+	border-bottom: 1px solid var(--tja-border);
+	font-size: 14px;
+	color: var(--tja-text);
+}
+
+.tja-in {
+	padding: 6px 14px 10px;
+}
+
+.tja-row {
+	display: grid;
+	grid-template-columns: 170px minmax(0, 1fr);
+	gap: 10px;
+	align-items: center;
+	padding: 8px 0;
+	border-bottom: 1px solid var(--tja-soft);
+}
+
+.tja-row:last-child {
+	border-bottom: 0;
+}
+
+.tja-row[data-top],
+.tja-row[data-top="1"] {
+	align-items: start;
+}
+
+.tja-l label,
+.tja-l .tja-lt {
+	font-weight: 600;
+}
+
+.tja-l small {
+	display: block;
+	color: var(--tja-muted);
+	font-weight: 400;
+}
+
+.tja-row[hidden] {
+	display: none;
+}
+
+.tja-row.is-disabled {
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+.tja-note {
+	margin: 6px 0;
+	color: var(--tja-muted);
+	font-size: 12px;
+}
+
+.tja-lead {
+	margin: 0 0 10px;
+}
+
+.tja-link {
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: var(--tja-accent);
+	font: inherit;
+	font-size: 11px;
+	font-weight: 400;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+/* The preview viewport is narrow: the tooltip wraps earlier than on a real page. */
+.tja-vp .topjump__tip {
+	max-width: 9rem;
+}
+
+.tja-vp .topjump--expand .topjump__lbl-t {
+	max-width: 10rem;
+}
+
+/* Touch target of the card reset link: at least 24 px high (32 px on narrow screens) without making the card header taller. */
+.tja-card h3 .tja-rs {
+	display: inline-flex;
+	align-items: center;
+	min-height: 24px;
+	margin-block: -4px;
+	padding-inline: 4px;
+}
+
+@media (max-width: 600px) {
+	.tja-card h3 .tja-rs {
+		min-height: 32px;
+		margin-block: -8px;
+	}
+}
+
+.tja-link:focus-visible {
+	outline: 2px solid var(--tja-accent);
+	outline-offset: 2px;
+}
+
+.tja-ov {
+	margin-inline-start: 8px;
+	font-size: 11px;
+	white-space: nowrap;
+}
+
+.tja-ov[hidden] {
+	display: none;
+}
+
+.tja-ov-b {
+	padding: 0 6px;
+	border-radius: 8px;
+	background: rgba(219, 166, 23, 0.2);
+	color: #996800;
+}
+
+/* Device tabs showing the inherited PC values: controls are visible but locked. */
+.tja-app[data-inherited="1"] .tja-dev-row,
+.tja-app[data-inherited="1"] .tja-presets {
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+/* ---------- controls ---------- */
+.tja-app input[type="text"],
+.tja-app input[type="number"],
+.tja-app select,
+.tja-app textarea {
+	border-color: var(--tja-border);
+	background-color: var(--tja-card);
+	color: var(--tja-text);
+}
+
+.tja-app input[type="number"] {
+	width: 72px;
+}
+
+.tja-app input[type="color"] {
+	width: 44px;
+	height: 30px;
+	padding: 1px;
+	border: 1px solid var(--tja-border);
+	border-radius: 3px;
+	background: var(--tja-card);
+}
+
+.tja-app input[type="range"] {
+	width: 160px;
+	max-width: 100%;
+	vertical-align: middle;
+	accent-color: var(--tja-accent);
+}
+
+.tja-app .tja-wide {
+	width: 100%;
+	max-width: none;
+}
+
+.tja-code {
+	font-family: Consolas, Monaco, monospace;
+}
+
+.tja-rng,
+.tja-num {
+	display: inline-flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.tja-rng b {
+	min-width: 2.4em;
+	text-align: end;
+}
+
+/* Value and unit stay together on one line with a shared baseline (the unit never wraps below the number). */
+.tja-val {
+	display: inline-flex;
+	align-items: baseline;
+	gap: 4px;
+	white-space: nowrap;
+}
+
+.tja-val b,
+.tja-val .tja-unit {
+	display: inline;
+	line-height: 1.4;
+}
+
+/* The slider gives way to the value and unit instead of pushing them to a new line. */
+.tja-rng:has(> .tja-val) {
+	flex-wrap: nowrap;
+}
+
+.tja-rng:has(> .tja-val) > input[type="range"] {
+	flex: 0 1 160px;
+	min-width: 70px;
+}
+
+.tja-num {
+	flex-wrap: nowrap;
+}
+
+.tja-full {
+	grid-column: 1 / -1;
+}
+
+.tja-row:has(> .tja-full) {
+	grid-template-columns: 1fr;
+}
+
+.tja-seg {
+	display: inline-flex;
+	flex-wrap: wrap;
+	overflow: hidden;
+	border: 1px solid var(--tja-border);
+	border-radius: 4px;
+	background: var(--tja-card);
+}
+
+.tja-seg button {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 12px;
+	border: 0;
+	border-inline-end: 1px solid var(--tja-border);
+	background: transparent;
+	color: var(--tja-text);
+	font: inherit;
+	cursor: pointer;
+}
+
+.tja-seg button[hidden] {
+	display: none;
+}
+
+.tja-seg button:last-child {
+	border-inline-end: 0;
+}
+
+.tja-seg button[aria-checked="true"] {
+	background: var(--tja-accent);
+	color: var(--tja-accent-t);
+}
+
+.tja-seg button:focus-visible,
+.tja-preset:focus-visible,
+.tja-icogrid button:focus-visible,
+.tja-pos button:focus-visible {
+	outline: 2px solid var(--tja-accent);
+	outline-offset: 2px;
+}
+
+.tja-di {
+	width: 16px;
+	height: 16px;
+	flex: none;
+}
+
+.tja-devbar {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 14px;
+	margin-bottom: 10px;
+}
+
+.tja-devbar [hidden] {
+	display: none;
+}
+
+/* WordPress 7 style toggle: fixed 36x18 box, thumb centred vertically with top:50% + translateY(-50%) */
+.tja-app .components-form-toggle {
+	position: relative;
+	display: inline-block;
+	flex: none;
+	width: 36px;
+	height: 18px;
+	vertical-align: middle;
+	cursor: pointer;
+}
+
+.tja-app .components-form-toggle__input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.tja-app .components-form-toggle__track {
+	position: absolute;
+	inset: 0;
+	box-sizing: border-box;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	border: 0;
+	border-radius: 999px;
+	background: #8c8f94;
+	transition: background 0.2s ease;
+	pointer-events: none;
+}
+
+.tja-app .components-form-toggle__thumb {
+	position: absolute;
+	top: 50%;
+	right: auto;
+	bottom: auto;
+	box-sizing: border-box;
+	left: 2px;
+	width: 14px;
+	height: 14px;
+	margin: 0;
+	border: 0;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+	transform: translate(0, -50%);
+	transition: transform 0.2s ease;
+	pointer-events: none;
+}
+
+.tja-app .components-form-toggle__input:checked + .components-form-toggle__track {
+	background: var(--tja-accent);
+}
+
+.tja-app .components-form-toggle__input:checked + .components-form-toggle__track + .components-form-toggle__thumb {
+	transform: translate(18px, -50%);
+}
+
+.tja-app .components-form-toggle__input:focus-visible + .components-form-toggle__track {
+	outline: 2px solid var(--tja-accent);
+	outline-offset: 2px;
+}
+
+.tja-app .components-form-toggle__input:disabled,
+.tja-app .components-form-toggle__input:disabled + .components-form-toggle__track {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.tja-swl {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.tja-swt {
+	cursor: pointer;
+}
+
+.tja-exg {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+	gap: 8px 14px;
+	padding: 6px 0;
+}
+
+/* position picker: 3x3 grid with an empty centre */
+.tja-pos {
+	display: inline-grid;
+	grid-template-columns: repeat(3, 30px);
+	grid-template-rows: repeat(3, 30px);
+	gap: 4px;
+	border: 0;
+	background: transparent;
+}
+
+.tja-pos button {
+	width: 30px;
+	height: 30px;
+	padding: 0;
+	justify-content: center;
+	border: 1px solid var(--tja-border);
+	border-radius: 3px;
+	background: var(--tja-card);
+	color: var(--tja-muted);
+	font-size: 13px;
+}
+
+.tja-pos button[aria-checked="true"] {
+	border-color: var(--tja-accent);
+	background: var(--tja-accent);
+	color: #fff;
+}
+
+.tja-pos [data-value="tl"] { grid-area: 1 / 1; }
+.tja-pos [data-value="t"] { grid-area: 1 / 2; }
+.tja-pos [data-value="tr"] { grid-area: 1 / 3; }
+.tja-pos [data-value="l"] { grid-area: 2 / 1; }
+.tja-pos [data-value="r"] { grid-area: 2 / 3; }
+.tja-pos [data-value="bl"] { grid-area: 3 / 1; }
+.tja-pos [data-value="b"] { grid-area: 3 / 2; }
+.tja-pos [data-value="br"] { grid-area: 3 / 3; }
+
+/* presets */
+.tja-presets {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.tja-preset {
+	min-width: 84px;
+	padding: 6px 8px;
+	border: 2px solid var(--tja-border);
+	border-radius: 6px;
+	background: var(--tja-card);
+	color: var(--tja-text);
+	font: inherit;
+	font-size: 12px;
+	text-align: center;
+	cursor: pointer;
+}
+
+.tja-preset[aria-pressed="true"] {
+	border-color: var(--tja-accent);
+}
+
+.tja-preset b {
+	display: grid;
+	place-items: center;
+	width: 34px;
+	height: 34px;
+	margin: 0 auto 4px;
+}
+
+.tja-preset b svg {
+	width: 55%;
+	height: 55%;
+}
+
+/* icon tiles */
+.tja-icogrid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+	gap: 8px;
+	border: 0;
+	background: transparent;
+	overflow: visible;
+}
+
+.tja-icogrid button {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 6px;
+	min-height: 78px;
+	padding: 10px 4px 6px;
+	text-align: center;
+	border: 2px solid var(--tja-border);
+	border-radius: 8px;
+	background: var(--tja-card);
+	color: var(--tja-text);
+	font-size: 11px;
+}
+
+.tja-icogrid button:last-child {
+	border-inline-end: 2px solid var(--tja-border);
+}
+
+.tja-icogrid {
+	grid-auto-rows: 1fr;
+	align-items: stretch;
+}
+
+.tja-icogrid svg {
+	display: block;
+	flex: none;
+	width: 28px;
+	height: 28px;
+}
+
+.tja-icogrid button > span {
+	display: block;
+	width: 100%;
+	line-height: 1.25;
+	text-align: center;
+	overflow-wrap: anywhere;
+}
+
+.tja-icogrid button[aria-checked="true"] {
+	border-color: var(--tja-accent);
+	background: var(--tja-soft);
+	color: var(--tja-accent);
+}
+
+.tja-media {
+	display: inline-flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.tja-thumb {
+	display: grid;
+	place-items: center;
+	width: 44px;
+	height: 44px;
+	overflow: hidden;
+	border: 1px dashed var(--tja-border);
+	border-radius: 4px;
+	background: var(--tja-soft);
+	color: var(--tja-muted);
+	font-size: 10px;
+	text-align: center;
+}
+
+.tja-thumb img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+/* ---------- preview ---------- */
+.tja-pv {
+	padding: 10px;
+	border: 1px solid var(--tja-border);
+	border-radius: 6px;
+	background: var(--tja-card);
+}
+
+.tja-pvh {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 8px;
+	font-size: 12px;
+}
+
+.tja-dev {
+	width: 100%;
+	margin: 0 auto;
+	overflow: hidden;
+	border: 1px solid var(--tja-border);
+	border-radius: 6px;
+	background: #fff;
+	transition: width 0.25s;
+}
+
+.tja-dev[data-d="tablet"] { width: 70%; }
+.tja-dev[data-d="mobile"] { width: 34%; min-width: 150px; }
+
+.tja-chrome {
+	display: flex;
+	align-items: center;
+	height: 22px;
+	padding: 0 8px;
+	background: #e5e7eb;
+}
+
+.tja-url {
+	flex: 1;
+	height: 11px;
+	border-radius: 6px;
+	background: #f9fafb;
+}
+
+.tja-vp {
+	position: relative;
+	height: 300px;
+	overflow: hidden;
+}
+
+.tja-scroller {
+	height: 100%;
+	overflow: auto;
+	scrollbar-width: thin;
+}
+
+.tja-page .m-h { height: 34px; background: #1f2937; position: sticky; top: 0; }
+.tja-page .m-t { width: 45%; height: 12px; margin: 16px 14px 8px; border-radius: 3px; background: #9ca3af; }
+.tja-page .m-p { height: 9px; margin: 7px 14px; border-radius: 4px; background: #d1d5db; }
+.tja-page .m-img { height: 70px; margin: 10px 14px; border-radius: 4px; background: #c7d2fe; }
+.tja-page .m-f { height: 40px; margin-top: 20px; background: #374151; }
+
+/* In the preview the control lives inside the mock viewport instead of the browser window. */
+.tja-vp .topjump {
+	position: absolute;
+}
+
+.tja-ctl {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 8px;
+	font-size: 12px;
+}
+
+.tja-ctl input[type="range"] {
+	flex: 1;
+	min-width: 100px;
+}
+
+.tja-thr {
+	color: var(--tja-muted);
+	font-size: 11px;
+}
+
+/* ---------- support ---------- */
+.tja-donation {
+	padding-top: 20px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.3;
+	text-align: center;
+}
+
+.tja-donation-box {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 32px;
+	margin: 20px 0;
+}
+
+.tja-donation-box img {
+	height: 32px;
+}
+
+.tja-donation-box img:hover {
+	transform: scale(1.05);
+	transition: transform 0.15s ease;
+}
+
+/* ---------- confirmation dialog ---------- */
+.tja-ovl {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 12px;
+	background: rgba(0, 0, 0, 0.55);
+}
+
+.tja-ovl[hidden] {
+	display: none;
+}
+
+.tja-dlg {
+	width: min(440px, 100%);
+	padding: 18px 20px;
+	border: 1px solid var(--tja-border);
+	border-radius: 8px;
+	background: var(--tja-card);
+	box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+	color: var(--tja-text);
+}
+
+.tja-dlg h2 {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 8px;
+	font-size: 17px;
+	font-weight: 600;
+	color: var(--tja-text);
+}
+
+.tja-dlg h2 svg {
+	flex: none;
+	width: 20px;
+	height: 20px;
+	color: #dba617;
+}
+
+.tja-dlg p {
+	margin: 0 0 6px;
+}
+
+.tja-acts {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	gap: 8px;
+	margin-top: 16px;
+}
+
+.tja-app .button.tja-danger {
+	border-color: var(--tja-err);
+	background: var(--tja-err);
+	color: #fff;
+}
+
+/* ---------- narrow screens: the preview becomes a drawer at the bottom ---------- */
+@media (max-width: 900px) {
+	.tja-cols {
+		grid-template-columns: 1fr;
+		padding-bottom: 70px;
+	}
+
+	.tja-pvwrap {
+		position: fixed;
+		inset-inline: 0;
+		bottom: 0;
+		z-index: 99;
+		max-width: 480px;
+		margin: 0 auto;
+		transform: translateY(calc(100% - 52px));
+		transition: transform 0.25s;
+	}
+
+	.tja-pvwrap.is-open {
+		transform: none;
+	}
+
+	.tja-pv {
+		border-radius: 12px 12px 0 0;
+		box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.3);
+	}
+
+	.tja-drawerbar {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		height: 36px;
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	.tja-row {
+		grid-template-columns: 1fr;
+	}
+
+	.tja-app .health-check-tab {
+		padding: 8px 11px;
+		font-size: 13px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tja-pvwrap,
+	.tja-dev,
+	.tja-app .components-form-toggle__track,
+	.tja-app .components-form-toggle__thumb {
+		transition: none;
+	}
+}
+
+.tja-save .tja-retry {
+	font-size: 12px;
+	color: var(--tja-err);
+}
+
+.tja-save .tja-retry[hidden],
+.tja-save [hidden] {
+	display: none;
+}
+
+.tja-noeffect {
+	display: block;
+	color: var(--tja-muted);
+	font-weight: 400;
+	font-style: italic;
+}
+
+.tja-noeffect[hidden] {
+	display: none;
+}
+
+.tja-play-ic {
+	display: inline-block;
+	min-width: 1em;
+	font-size: 11px;
+	text-align: center;
+}

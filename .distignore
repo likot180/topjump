@@ -1,0 +1,18 @@
+﻿# Files and folders that are not part of the release package (WordPress.org / wp dist-archive convention).
+/tools
+/.git
+/.github
+/.gitignore
+/.gitattributes
+/.distignore
+/node_modules
+/tests
+/phpunit.xml*
+/composer.json
+/composer.lock
+/package.json
+/package-lock.json
+*.log
+*.zip
+.DS_Store
+Thumbs.db

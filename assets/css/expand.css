@@ -1,0 +1,83 @@
+/*
+ * Expanding label: on hover or keyboard focus the control grows into a pill and shows the text next to the icon.
+ * Loaded only when the option "Control expands" is on (class .topjump--expand on the control, see button.php).
+ * The control stays anchored to its edge (logical insets), the height does not change, no JS: the width follows the
+ * text through a grid track that goes from 0fr to 1fr. Touch screens (no hover) keep the plain round control.
+ */
+
+.topjump__lbl {
+	display: none;
+}
+
+@media (hover: hover) {
+	.topjump--expand {
+		width: fit-content;
+		min-width: var(--tj-w);
+		grid-template-columns: var(--tj-w) auto;
+		grid-template-rows: var(--tj-w);
+		justify-content: start;
+		border-radius: var(--tj-rpx, var(--tj-radius, 50%));
+	}
+
+	.topjump--expand .topjump__icon {
+		grid-area: 1 / 1;
+	}
+
+	.topjump--expand .topjump__lbl {
+		grid-area: 1 / 2;
+		/* Positioned, so it paints above the background layer (::before is absolutely positioned). */
+		position: relative;
+		display: grid;
+		grid-template-columns: minmax(0, 0fr);
+		align-items: center;
+		height: 100%;
+		min-width: 0;
+		opacity: 0;
+		color: var(--tj-fg, #fff);
+		font: 500 clamp(12px, calc(var(--tj-w) * 0.3), 18px) / 1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+		white-space: nowrap;
+		pointer-events: none;
+		transition: grid-template-columns 0.25s ease, opacity 0.2s ease;
+	}
+
+	.topjump--expand .topjump__lbl-t {
+		box-sizing: border-box;
+		min-width: 0;
+		max-width: var(--tj-lbl-max, 20rem);
+		overflow: hidden;
+		padding-inline-end: calc(var(--tj-w) * 0.4);
+		text-overflow: ellipsis;
+		opacity: var(--tj-icon-op, 1);
+		transition: opacity 0.15s ease;
+	}
+
+	.topjump--expand:hover .topjump__lbl-t,
+	.topjump--expand:focus-visible .topjump__lbl-t {
+		opacity: var(--tj-icon-op-h, var(--tj-icon-op, 1));
+	}
+
+	/* The control grows instead of being enlarged. */
+	.topjump--expand:hover,
+	.topjump--expand:focus-visible {
+		scale: none;
+	}
+
+	.topjump--expand:hover .topjump__lbl,
+	.topjump--expand:focus-visible .topjump__lbl {
+		grid-template-columns: minmax(0, 1fr);
+		opacity: 1;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.topjump__lbl,
+	.topjump__lbl-t {
+		transition: none !important;
+	}
+}
+
+@media print {
+	.topjump__lbl {
+		display: none !important;
+	}
+}
