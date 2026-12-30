@@ -60,7 +60,7 @@ def esc(s):
 
 def header(locale):
     lines = [
-        'Project-Id-Version: TopJump 1.0.0',
+        'Project-Id-Version: TopJump 1.1.0',
         'Report-Msgid-Bugs-To: ',
         'POT-Creation-Date: ',
         'PO-Revision-Date: ',

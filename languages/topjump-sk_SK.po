@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: TopJump 1.0.0\n"
+"Project-Id-Version: TopJump 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
@@ -57,7 +57,7 @@ msgstr "Polia označené „prepísané“ sa líšia od nastavení PC."
 msgid "Restore this section to defaults?"
 msgstr "Obnoviť predvolené hodnoty tejto sekcie?"
 
-#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:111 includes/frontend/class-topjump-frontend.php:113
+#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:113 includes/frontend/class-topjump-frontend.php:113
 msgid "To top"
 msgstr "Hore"
 
@@ -407,7 +407,7 @@ msgstr "Animácie a skrývanie"
 msgid "Appearing animation"
 msgstr "Animácia zobrazenia"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:102
+#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:104
 msgid "None"
 msgstr "Žiadna"
 
@@ -516,42 +516,54 @@ msgid "100 % = no size change; the icon always stays inside the control"
 msgstr "100 % = bez zmeny veľkosti; ikona vždy zostane vnútri ovládacieho prvku"
 
 #: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Different icon color on hover"
+msgstr "Iná farba ikony po nabehnutí myšou"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Changes only the icon, not the background or the label text. An image from the Media Library cannot be recolored."
+msgstr "Mení len ikonu, nie pozadie ani text popisku. Obrázok z knižnice médií sa nedá prefarbiť."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+msgid "Icon color on hover"
+msgstr "Farba ikony po nabehnutí myšou"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "Different opacity on hover"
 msgstr "Iná priehľadnosť po nabehnutí myšou"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "The control and the icon change their opacity smoothly while the pointer is over them."
 msgstr "Ovládací prvok a ikona plynulo zmenia priehľadnosť, kým je nad nimi ukazovateľ."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+#: includes/admin/tabs/class-topjump-tab-behavior.php:92
 msgid "Control opacity on hover"
 msgstr "Priehľadnosť ovládacieho prvku po nabehnutí myšou"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:91
+#: includes/admin/tabs/class-topjump-tab-behavior.php:93
 msgid "Icon opacity on hover"
 msgstr "Priehľadnosť ikony po nabehnutí myšou"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:95 includes/admin/tabs/class-topjump-tab-behavior.php:97
+#: includes/admin/tabs/class-topjump-tab-behavior.php:97 includes/admin/tabs/class-topjump-tab-behavior.php:99
 msgid "Label on hover"
 msgstr "Popisok po nabehnutí myšou"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:98
+#: includes/admin/tabs/class-topjump-tab-behavior.php:100
 msgid "A short text while the pointer is over the control or it has keyboard focus. It is not shown on touch screens."
 msgstr "Krátky text, kým je ukazovateľ nad ovládacím prvkom alebo má fokus klávesnice. Na dotykových obrazovkách sa nezobrazuje."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:103
+#: includes/admin/tabs/class-topjump-tab-behavior.php:105
 msgid "Tooltip"
 msgstr "Popisok"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:104
+#: includes/admin/tabs/class-topjump-tab-behavior.php:106
 msgid "Control expands"
 msgstr "Ovládací prvok sa rozšíri"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "Label text"
 msgstr "Text popisku"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "up to 60 characters; empty = default text"
 msgstr "do 60 znakov; prázdne = predvolený text"
 
@@ -756,26 +768,38 @@ msgid "from the Media Library"
 msgstr "z knižnice médií"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:49
-msgid "Icon size"
-msgstr "Veľkosť ikony"
+msgid "Icon width"
+msgstr "Šírka ikony"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:49
+#: includes/admin/tabs/class-topjump-tab-icon.php:49 includes/admin/tabs/class-topjump-tab-icon.php:50
 msgid "percent of the control size"
 msgstr "percentá veľkosti ovládacieho prvku"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "Icon height"
+msgstr "Výška ikony"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51 includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "Link values"
+msgstr "Prepojiť hodnoty"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "the same width and height; turn off to stretch the icon to both values"
+msgstr "rovnaká šírka a výška; vypnutím sa ikona roztiahne na obe hodnoty"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "Icon opacity"
 msgstr "Priehľadnosť ikony"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:50
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "independent from the control opacity"
 msgstr "nezávislá od priehľadnosti ovládacieho prvku"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "Icon offset"
 msgstr "Posun ikony"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "horizontal and vertical shift"
 msgstr "vodorovný a zvislý posun"
 
@@ -834,10 +858,6 @@ msgstr "Zvislý odstup"
 #: includes/admin/tabs/class-topjump-tab-position.php:67
 msgid "from the top / bottom edge"
 msgstr "od horného / dolného okraja"
-
-#: includes/admin/tabs/class-topjump-tab-position.php:68
-msgid "Link values"
-msgstr "Prepojiť hodnoty"
 
 #: includes/admin/tabs/class-topjump-tab-position.php:68
 msgid "the same margin horizontally and vertically (diagonally)"

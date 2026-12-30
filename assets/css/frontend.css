@@ -83,6 +83,8 @@
 .topjump:hover .topjump__icon,
 .topjump:focus-visible .topjump__icon {
 	opacity: var(--tj-icon-op-h, var(--tj-icon-op, 1));
+	/* Icon color on hover: only the icon (the label text keeps its own color). */
+	color: var(--tj-fg-h, var(--tj-fg, #fff));
 }
 
 .topjump:focus-visible {
@@ -99,7 +101,7 @@
 	height: 100%;
 	opacity: var(--tj-icon-op, 1);
 	pointer-events: none;
-	transition: opacity 0.15s ease;
+	transition: opacity 0.15s ease, color 0.15s ease;
 }
 
 /* When devices use different icons, each variant is shown only on its devices (--tj-v0..2 set per media query). */
@@ -110,9 +112,10 @@
 .topjump__icon svg,
 .topjump__icon img {
 	display: block;
-	width: var(--tj-isize, 50%);
-	height: var(--tj-isize, 50%);
-	object-fit: contain;
+	/* Width and height make a frame. Linked values: a square frame, the shape is kept (image: contain). Unlinked: the icon is stretched (image: fill; built-in SVGs use preserveAspectRatio=none). */
+	width: var(--tj-iw, 50%);
+	height: var(--tj-ih, 50%);
+	object-fit: var(--tj-ifit, contain);
 	transform: translate(var(--tj-ix, 0), var(--tj-iy, 0));
 	transition: scale 0.15s ease;
 }

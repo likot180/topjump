@@ -39,6 +39,13 @@ class Settings {
 
 			unset( $saved['tooltip_enabled'] );
 
+			// Settings saved before the icon had a width and a height: icon_size goes to both.
+			foreach ( Defaults::DEVICES as $device ) {
+				if ( isset( $saved['devices'][ $device ]['fields'] ) && is_array( $saved['devices'][ $device ]['fields'] ) ) {
+					$saved['devices'][ $device ]['fields'] = Sanitizer::migrate_fields( $saved['devices'][ $device ]['fields'] );
+				}
+			}
+
 			self::$stored = self::merge( Defaults::all(), $saved );
 		}
 

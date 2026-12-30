@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: TopJump 1.0.0\n"
+"Project-Id-Version: TopJump 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
@@ -57,7 +57,7 @@ msgstr "A „felülírva” jelölésű mezők eltérnek a PC beállításaitól
 msgid "Restore this section to defaults?"
 msgstr "Visszaállítja ennek a szakasznak az alapértékeit?"
 
-#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:111 includes/frontend/class-topjump-frontend.php:113
+#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:113 includes/frontend/class-topjump-frontend.php:113
 msgid "To top"
 msgstr "Fel"
 
@@ -407,7 +407,7 @@ msgstr "Animációk és elrejtés"
 msgid "Appearing animation"
 msgstr "Megjelenési animáció"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:102
+#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:104
 msgid "None"
 msgstr "Nincs"
 
@@ -516,42 +516,54 @@ msgid "100 % = no size change; the icon always stays inside the control"
 msgstr "100 % = nincs méretváltozás; az ikon mindig a vezérlőn belül marad"
 
 #: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Different icon color on hover"
+msgstr "Eltérő ikonszín rámutatáskor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Changes only the icon, not the background or the label text. An image from the Media Library cannot be recolored."
+msgstr "Csak az ikont változtatja, a hátteret és a felirat szövegét nem. A médiatárból származó kép nem színezhető át."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+msgid "Icon color on hover"
+msgstr "Az ikon színe rámutatáskor"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "Different opacity on hover"
 msgstr "Eltérő átlátszóság rámutatáskor"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "The control and the icon change their opacity smoothly while the pointer is over them."
 msgstr "A vezérlő és az ikon átlátszósága finoman változik, amíg a mutató felettük van."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+#: includes/admin/tabs/class-topjump-tab-behavior.php:92
 msgid "Control opacity on hover"
 msgstr "A vezérlő átlátszósága rámutatáskor"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:91
+#: includes/admin/tabs/class-topjump-tab-behavior.php:93
 msgid "Icon opacity on hover"
 msgstr "Az ikon átlátszósága rámutatáskor"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:95 includes/admin/tabs/class-topjump-tab-behavior.php:97
+#: includes/admin/tabs/class-topjump-tab-behavior.php:97 includes/admin/tabs/class-topjump-tab-behavior.php:99
 msgid "Label on hover"
 msgstr "Felirat egérrel való rámutatáskor"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:98
+#: includes/admin/tabs/class-topjump-tab-behavior.php:100
 msgid "A short text while the pointer is over the control or it has keyboard focus. It is not shown on touch screens."
 msgstr "Rövid szöveg, amíg a mutató a vezérlő felett van, vagy az billentyűzetfókuszt kapott. Érintőképernyőn nem jelenik meg."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:103
+#: includes/admin/tabs/class-topjump-tab-behavior.php:105
 msgid "Tooltip"
 msgstr "Súgó"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:104
+#: includes/admin/tabs/class-topjump-tab-behavior.php:106
 msgid "Control expands"
 msgstr "A vezérlő kibővül"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "Label text"
 msgstr "A felirat szövege"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "up to 60 characters; empty = default text"
 msgstr "legfeljebb 60 karakter; üres = alapértelmezett szöveg"
 
@@ -756,26 +768,38 @@ msgid "from the Media Library"
 msgstr "a médiatárból"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:49
-msgid "Icon size"
-msgstr "Ikon mérete"
+msgid "Icon width"
+msgstr "Az ikon szélessége"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:49
+#: includes/admin/tabs/class-topjump-tab-icon.php:49 includes/admin/tabs/class-topjump-tab-icon.php:50
 msgid "percent of the control size"
 msgstr "a vezérlő méretének százaléka"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "Icon height"
+msgstr "Az ikon magassága"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51 includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "Link values"
+msgstr "Értékek összekapcsolása"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "the same width and height; turn off to stretch the icon to both values"
+msgstr "azonos szélesség és magasság; kikapcsolva az ikon mindkét értékre nyúlik"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "Icon opacity"
 msgstr "Az ikon átlátszatlansága"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:50
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "independent from the control opacity"
 msgstr "független a vezérlő átlátszatlanságától"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "Icon offset"
 msgstr "Ikon eltolása"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "horizontal and vertical shift"
 msgstr "vízszintes és függőleges eltolás"
 
@@ -834,10 +858,6 @@ msgstr "Függőleges margó"
 #: includes/admin/tabs/class-topjump-tab-position.php:67
 msgid "from the top / bottom edge"
 msgstr "a felső / alsó szélétől"
-
-#: includes/admin/tabs/class-topjump-tab-position.php:68
-msgid "Link values"
-msgstr "Értékek összekapcsolása"
 
 #: includes/admin/tabs/class-topjump-tab-position.php:68
 msgid "the same margin horizontally and vertically (diagonally)"

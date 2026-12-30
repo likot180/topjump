@@ -66,7 +66,11 @@ class Defaults {
 			// Icon.
 			'icon'            => array( 'type' => 'enum', 'default' => 'chevron', 'values' => array_merge( Icons::keys(), array( 'custom' ) ) ),
 			'icon_attachment' => array( 'type' => 'attachment', 'default' => 0 ),
-			'icon_size'       => array( 'type' => 'int', 'default' => 50, 'min' => 20, 'max' => 90 ),
+			// Frame of the icon in percent of the control (the icon keeps its shape and fits in the frame). Replaces the former single icon_size.
+			'icon_width'      => array( 'type' => 'int', 'default' => 50, 'min' => 20, 'max' => 90 ),
+			'icon_height'     => array( 'type' => 'int', 'default' => 50, 'min' => 20, 'max' => 90 ),
+			// Linked: the height follows the width and the icon keeps its shape. Unlinked: the icon is stretched to width x height.
+			'icon_linked'     => array( 'type' => 'bool', 'default' => true ),
 			'icon_opacity'    => array( 'type' => 'int', 'default' => 100, 'min' => 10, 'max' => 100 ),
 			'icon_x'          => array( 'type' => 'int', 'default' => 0, 'min' => -20, 'max' => 20 ),
 			'icon_y'          => array( 'type' => 'int', 'default' => 0, 'min' => -20, 'max' => 20 ),
@@ -83,6 +87,9 @@ class Defaults {
 			'hover_scale'     => array( 'type' => 'int', 'default' => 108, 'min' => 100, 'max' => 140 ),
 			// Enlargement of the icon alone on hover (the control itself is enlarged by hover_scale); limited so the icon stays inside.
 			'icon_hover_scale' => array( 'type' => 'int', 'default' => 100, 'min' => 100, 'max' => 200 ),
+			// Own icon color on hover (the icon only, not the background or the label text); off = the normal icon color.
+			'hover_icon_color' => array( 'type' => 'bool', 'default' => false ),
+			'icon_color_hover' => array( 'type' => 'color', 'default' => '#ffffff' ),
 			// Own opacity on hover; off = the opacity stays as it is normally.
 			'hover_opacity'      => array( 'type' => 'bool', 'default' => false ),
 			'opacity_hover'      => array( 'type' => 'int', 'default' => 100, 'min' => 10, 'max' => 100 ),

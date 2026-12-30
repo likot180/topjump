@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: TopJump 1.0.0\n"
+"Project-Id-Version: TopJump 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
@@ -57,7 +57,7 @@ msgstr "Os campos marcados como «substituído» diferem das definições do PC.
 msgid "Restore this section to defaults?"
 msgstr "Repor as predefinições desta secção?"
 
-#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:111 includes/frontend/class-topjump-frontend.php:113
+#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:113 includes/frontend/class-topjump-frontend.php:113
 msgid "To top"
 msgstr "Ir para o topo"
 
@@ -407,7 +407,7 @@ msgstr "Animações e ocultação"
 msgid "Appearing animation"
 msgstr "Animação de aparecimento"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:102
+#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:104
 msgid "None"
 msgstr "Nenhuma"
 
@@ -516,42 +516,54 @@ msgid "100 % = no size change; the icon always stays inside the control"
 msgstr "100 % = sem alteração de tamanho; o ícone fica sempre dentro do controlo"
 
 #: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Different icon color on hover"
+msgstr "Cor do ícone diferente ao passar o rato"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Changes only the icon, not the background or the label text. An image from the Media Library cannot be recolored."
+msgstr "Altera apenas o ícone, não o fundo nem o texto da etiqueta. Uma imagem da biblioteca de multimédia não pode ser recolorida."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+msgid "Icon color on hover"
+msgstr "Cor do ícone ao passar o rato"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "Different opacity on hover"
 msgstr "Opacidade diferente ao passar o rato"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "The control and the icon change their opacity smoothly while the pointer is over them."
 msgstr "O controlo e o ícone mudam a opacidade suavemente enquanto o ponteiro está sobre eles."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+#: includes/admin/tabs/class-topjump-tab-behavior.php:92
 msgid "Control opacity on hover"
 msgstr "Opacidade do controlo ao passar o rato"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:91
+#: includes/admin/tabs/class-topjump-tab-behavior.php:93
 msgid "Icon opacity on hover"
 msgstr "Opacidade do ícone ao passar o rato"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:95 includes/admin/tabs/class-topjump-tab-behavior.php:97
+#: includes/admin/tabs/class-topjump-tab-behavior.php:97 includes/admin/tabs/class-topjump-tab-behavior.php:99
 msgid "Label on hover"
 msgstr "Etiqueta ao passar o rato"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:98
+#: includes/admin/tabs/class-topjump-tab-behavior.php:100
 msgid "A short text while the pointer is over the control or it has keyboard focus. It is not shown on touch screens."
 msgstr "Um texto curto enquanto o ponteiro está sobre o controlo ou este tem o foco do teclado. Não é mostrado em ecrãs táteis."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:103
+#: includes/admin/tabs/class-topjump-tab-behavior.php:105
 msgid "Tooltip"
 msgstr "Dica"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:104
+#: includes/admin/tabs/class-topjump-tab-behavior.php:106
 msgid "Control expands"
 msgstr "O controlo expande-se"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "Label text"
 msgstr "Texto da etiqueta"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "up to 60 characters; empty = default text"
 msgstr "até 60 caracteres; vazio = texto predefinido"
 
@@ -756,26 +768,38 @@ msgid "from the Media Library"
 msgstr "da biblioteca de multimédia"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:49
-msgid "Icon size"
-msgstr "Tamanho do ícone"
+msgid "Icon width"
+msgstr "Largura do ícone"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:49
+#: includes/admin/tabs/class-topjump-tab-icon.php:49 includes/admin/tabs/class-topjump-tab-icon.php:50
 msgid "percent of the control size"
 msgstr "percentagem do tamanho do controlo"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "Icon height"
+msgstr "Altura do ícone"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51 includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "Link values"
+msgstr "Associar valores"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "the same width and height; turn off to stretch the icon to both values"
+msgstr "mesma largura e altura; desative para esticar o ícone para ambos os valores"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "Icon opacity"
 msgstr "Opacidade do ícone"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:50
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "independent from the control opacity"
 msgstr "independente da opacidade do controlo"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "Icon offset"
 msgstr "Deslocamento do ícone"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "horizontal and vertical shift"
 msgstr "deslocamento horizontal e vertical"
 
@@ -834,10 +858,6 @@ msgstr "Margem vertical"
 #: includes/admin/tabs/class-topjump-tab-position.php:67
 msgid "from the top / bottom edge"
 msgstr "da margem superior / inferior"
-
-#: includes/admin/tabs/class-topjump-tab-position.php:68
-msgid "Link values"
-msgstr "Associar valores"
 
 #: includes/admin/tabs/class-topjump-tab-position.php:68
 msgid "the same margin horizontally and vertically (diagonally)"

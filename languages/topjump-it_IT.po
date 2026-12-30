@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: TopJump 1.0.0\n"
+"Project-Id-Version: TopJump 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
@@ -57,7 +57,7 @@ msgstr "I campi contrassegnati come «sovrascritto» differiscono dalle impostaz
 msgid "Restore this section to defaults?"
 msgstr "Ripristinare i valori predefiniti di questa sezione?"
 
-#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:111 includes/frontend/class-topjump-frontend.php:113
+#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:113 includes/frontend/class-topjump-frontend.php:113
 msgid "To top"
 msgstr "In alto"
 
@@ -407,7 +407,7 @@ msgstr "Animazioni e nascondimento"
 msgid "Appearing animation"
 msgstr "Animazione di comparsa"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:102
+#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:104
 msgid "None"
 msgstr "Nessuna"
 
@@ -516,42 +516,54 @@ msgid "100 % = no size change; the icon always stays inside the control"
 msgstr "100 % = nessuna variazione di dimensione; l’icona resta sempre nel controllo"
 
 #: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Different icon color on hover"
+msgstr "Colore dell’icona diverso al passaggio del mouse"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Changes only the icon, not the background or the label text. An image from the Media Library cannot be recolored."
+msgstr "Cambia solo l’icona, non lo sfondo né il testo dell’etichetta. Un’immagine della libreria multimediale non può essere ricolorata."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+msgid "Icon color on hover"
+msgstr "Colore dell’icona al passaggio del mouse"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "Different opacity on hover"
 msgstr "Opacità diversa al passaggio del mouse"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "The control and the icon change their opacity smoothly while the pointer is over them."
 msgstr "Il controllo e l’icona cambiano gradualmente opacità mentre il puntatore è sopra di essi."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+#: includes/admin/tabs/class-topjump-tab-behavior.php:92
 msgid "Control opacity on hover"
 msgstr "Opacità del controllo al passaggio del mouse"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:91
+#: includes/admin/tabs/class-topjump-tab-behavior.php:93
 msgid "Icon opacity on hover"
 msgstr "Opacità dell’icona al passaggio del mouse"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:95 includes/admin/tabs/class-topjump-tab-behavior.php:97
+#: includes/admin/tabs/class-topjump-tab-behavior.php:97 includes/admin/tabs/class-topjump-tab-behavior.php:99
 msgid "Label on hover"
 msgstr "Etichetta al passaggio del mouse"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:98
+#: includes/admin/tabs/class-topjump-tab-behavior.php:100
 msgid "A short text while the pointer is over the control or it has keyboard focus. It is not shown on touch screens."
 msgstr "Un breve testo mentre il puntatore è sul controllo o questo ha il focus da tastiera. Non viene mostrato sui touch screen."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:103
+#: includes/admin/tabs/class-topjump-tab-behavior.php:105
 msgid "Tooltip"
 msgstr "Suggerimento"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:104
+#: includes/admin/tabs/class-topjump-tab-behavior.php:106
 msgid "Control expands"
 msgstr "Il controllo si espande"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "Label text"
 msgstr "Testo dell’etichetta"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "up to 60 characters; empty = default text"
 msgstr "fino a 60 caratteri; vuoto = testo predefinito"
 
@@ -756,26 +768,38 @@ msgid "from the Media Library"
 msgstr "dalla libreria multimediale"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:49
-msgid "Icon size"
-msgstr "Dimensione dell’icona"
+msgid "Icon width"
+msgstr "Larghezza dell’icona"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:49
+#: includes/admin/tabs/class-topjump-tab-icon.php:49 includes/admin/tabs/class-topjump-tab-icon.php:50
 msgid "percent of the control size"
 msgstr "percentuale della dimensione del controllo"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "Icon height"
+msgstr "Altezza dell’icona"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51 includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "Link values"
+msgstr "Collega i valori"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "the same width and height; turn off to stretch the icon to both values"
+msgstr "stessa larghezza e altezza; disattiva per allungare l’icona a entrambi i valori"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "Icon opacity"
 msgstr "Opacità dell’icona"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:50
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "independent from the control opacity"
 msgstr "indipendente dall’opacità del controllo"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "Icon offset"
 msgstr "Scostamento dell’icona"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "horizontal and vertical shift"
 msgstr "spostamento orizzontale e verticale"
 
@@ -834,10 +858,6 @@ msgstr "Margine verticale"
 #: includes/admin/tabs/class-topjump-tab-position.php:67
 msgid "from the top / bottom edge"
 msgstr "dal bordo superiore / inferiore"
-
-#: includes/admin/tabs/class-topjump-tab-position.php:68
-msgid "Link values"
-msgstr "Collega i valori"
 
 #: includes/admin/tabs/class-topjump-tab-position.php:68
 msgid "the same margin horizontally and vertically (diagonally)"

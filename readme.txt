@@ -4,7 +4,7 @@ Tags: back to top, scroll to top, button, scroll, responsive
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0-standalone.html
 
@@ -43,6 +43,10 @@ By CSS media queries on the width of the browser window (default: tablet up to 1
 In one option, `topjump_settings`, which is removed when the plugin is deleted.
 
 == Changelog ==
+
+= 1.1.0 =
+* The icon has its own width and height (the former icon size is kept for both). "Link values" (on by default) makes the height follow the width and keeps the shape; turned off, the icon is stretched to both values.
+* Optional icon color on hover or keyboard focus.
 
 = 1.0.0 =
 * First release.

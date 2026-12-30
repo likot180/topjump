@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: TopJump 1.0.0\n"
+"Project-Id-Version: TopJump 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
@@ -57,7 +57,7 @@ msgstr "Pola oznaczone „nadpisane” różnią się od ustawień PC."
 msgid "Restore this section to defaults?"
 msgstr "Przywrócić domyślne ustawienia sekcji?"
 
-#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:111 includes/frontend/class-topjump-frontend.php:113
+#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:113 includes/frontend/class-topjump-frontend.php:113
 msgid "To top"
 msgstr "Do góry"
 
@@ -407,7 +407,7 @@ msgstr "Animacje i ukrywanie"
 msgid "Appearing animation"
 msgstr "Animacja pojawiania"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:102
+#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:104
 msgid "None"
 msgstr "Brak"
 
@@ -516,42 +516,54 @@ msgid "100 % = no size change; the icon always stays inside the control"
 msgstr "100 % = bez zmiany rozmiaru; ikona zawsze mieści się w kontrolce"
 
 #: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Different icon color on hover"
+msgstr "Inny kolor ikony po najechaniu"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+msgid "Changes only the icon, not the background or the label text. An image from the Media Library cannot be recolored."
+msgstr "Zmienia tylko ikonę, nie tło ani tekst etykiety. Obrazu z Biblioteki mediów nie można przekolorować."
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+msgid "Icon color on hover"
+msgstr "Kolor ikony po najechaniu"
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "Different opacity on hover"
 msgstr "Inna przezroczystość po najechaniu"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:89
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
 msgid "The control and the icon change their opacity smoothly while the pointer is over them."
 msgstr "Kontrolka i ikona płynnie zmieniają przezroczystość, gdy wskaźnik jest nad nimi."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:90
+#: includes/admin/tabs/class-topjump-tab-behavior.php:92
 msgid "Control opacity on hover"
 msgstr "Przezroczystość kontrolki po najechaniu"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:91
+#: includes/admin/tabs/class-topjump-tab-behavior.php:93
 msgid "Icon opacity on hover"
 msgstr "Przezroczystość ikony po najechaniu"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:95 includes/admin/tabs/class-topjump-tab-behavior.php:97
+#: includes/admin/tabs/class-topjump-tab-behavior.php:97 includes/admin/tabs/class-topjump-tab-behavior.php:99
 msgid "Label on hover"
 msgstr "Etykieta po najechaniu"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:98
+#: includes/admin/tabs/class-topjump-tab-behavior.php:100
 msgid "A short text while the pointer is over the control or it has keyboard focus. It is not shown on touch screens."
 msgstr "Krótki tekst, gdy wskaźnik jest nad kontrolką lub ma ona fokus klawiatury. Nie jest pokazywany na ekranach dotykowych."
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:103
+#: includes/admin/tabs/class-topjump-tab-behavior.php:105
 msgid "Tooltip"
 msgstr "Podpowiedź"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:104
+#: includes/admin/tabs/class-topjump-tab-behavior.php:106
 msgid "Control expands"
 msgstr "Kontrolka rozszerza się"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "Label text"
 msgstr "Tekst etykiety"
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "up to 60 characters; empty = default text"
 msgstr "do 60 znaków; puste = tekst domyślny"
 
@@ -756,26 +768,38 @@ msgid "from the Media Library"
 msgstr "z Biblioteki mediów"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:49
-msgid "Icon size"
-msgstr "Rozmiar ikony"
+msgid "Icon width"
+msgstr "Szerokość ikony"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:49
+#: includes/admin/tabs/class-topjump-tab-icon.php:49 includes/admin/tabs/class-topjump-tab-icon.php:50
 msgid "percent of the control size"
 msgstr "procent rozmiaru kontrolki"
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "Icon height"
+msgstr "Wysokość ikony"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51 includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "Link values"
+msgstr "Powiąż wartości"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "the same width and height; turn off to stretch the icon to both values"
+msgstr "ta sama szerokość i wysokość; wyłącz, aby rozciągnąć ikonę do obu wartości"
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "Icon opacity"
 msgstr "Przezroczystość ikony"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:50
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "independent from the control opacity"
 msgstr "niezależna od przezroczystości kontrolki"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "Icon offset"
 msgstr "Wyrównanie ikony"
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "horizontal and vertical shift"
 msgstr "przesunięcie w poziomie i w pionie"
 
@@ -834,10 +858,6 @@ msgstr "Odstęp pionowy"
 #: includes/admin/tabs/class-topjump-tab-position.php:67
 msgid "from the top / bottom edge"
 msgstr "od górnej / dolnej krawędzi"
-
-#: includes/admin/tabs/class-topjump-tab-position.php:68
-msgid "Link values"
-msgstr "Powiąż wartości"
 
 #: includes/admin/tabs/class-topjump-tab-position.php:68
 msgid "the same margin horizontally and vertically (diagonally)"

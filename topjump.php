@@ -3,7 +3,7 @@
  * Plugin Name: TopJump
  * Plugin URI: https://likoton.pl
  * Description: A configurable "back to top" button with separate settings for desktop, tablet and phone, a live preview and autosave.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author: LiKoToN
  * License: GPLv3
  * License URI: https://www.gnu.org/licenses/gpl-3.0-standalone.html
@@ -17,8 +17,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TOPJUMP_VERSION', '1.0.0' );
-define( 'TOPJUMP_DB_VERSION', '2' );
+define( 'TOPJUMP_VERSION', '1.1.0' );
+define( 'TOPJUMP_DB_VERSION', '4' );
 define( 'TOPJUMP_FILE', __FILE__ );
 define( 'TOPJUMP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'TOPJUMP_URL', plugin_dir_url( __FILE__ ) );

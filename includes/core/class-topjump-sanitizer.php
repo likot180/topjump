@@ -66,7 +66,7 @@ class Sanitizer {
 
 		foreach ( Defaults::DEVICES as $device ) {
 			$dev    = isset( $input['devices'][ $device ] ) && is_array( $input['devices'][ $device ] ) ? $input['devices'][ $device ] : array();
-			$fields = isset( $dev['fields'] ) && is_array( $dev['fields'] ) ? $dev['fields'] : array();
+			$fields = isset( $dev['fields'] ) && is_array( $dev['fields'] ) ? self::migrate_fields( $dev['fields'] ) : array();
 			$sparse = 'desktop' !== $device;
 
 			$entry = array(
@@ -82,6 +82,31 @@ class Sanitizer {
 		}
 
 		return $out;
+	}
+
+	/**
+	 * Older saves: the single icon_size becomes both the icon width and the icon height (unless these are already there); a different width and height without the link key start unlinked.
+	 * Used by the sanitizer and by Settings::get_stored() (the front end never writes, so it maps on read as well).
+	 *
+	 * @param array $fields Device fields (complete or sparse).
+	 */
+	public static function migrate_fields( array $fields ) {
+		if ( array_key_exists( 'icon_size', $fields ) ) {
+			foreach ( array( 'icon_width', 'icon_height' ) as $key ) {
+				if ( ! array_key_exists( $key, $fields ) ) {
+					$fields[ $key ] = $fields['icon_size'];
+				}
+			}
+
+			unset( $fields['icon_size'] );
+		}
+
+		if ( isset( $fields['icon_width'], $fields['icon_height'] ) && ! array_key_exists( 'icon_linked', $fields ) && (int) $fields['icon_width'] !== (int) $fields['icon_height'] ) {
+			// Saved with different width and height before the link existed: keep both values, so the link starts off.
+			$fields['icon_linked'] = false;
+		}
+
+		return $fields;
 	}
 
 	/**

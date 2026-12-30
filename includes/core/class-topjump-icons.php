@@ -49,7 +49,9 @@ class Icons {
 		if ( ! isset( $cache[ $key ] ) ) {
 			$file  = TOPJUMP_DIR . 'assets/icons/' . $key . '.svg';
 			$svg   = is_readable( $file ) ? file_get_contents( $file ) : ''; // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- local plugin file.
-			$cache[ $key ] = wp_kses( (string) $svg, self::allowed_html() );
+			$svg           = wp_kses( (string) $svg, self::allowed_html() );
+			// The frame decides the shape: a linked (square) frame keeps the icon undistorted, an unlinked one stretches it.
+			$cache[ $key ] = false === stripos( $svg, 'preserveaspectratio' ) ? preg_replace( '/<svg\b/i', '<svg preserveAspectRatio="none"', $svg, 1 ) : $svg;
 		}
 
 		return $cache[ $key ];

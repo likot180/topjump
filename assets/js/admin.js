@@ -152,6 +152,11 @@
 			} );
 		}
 
+		// Linked icon values: the height follows the width.
+		if ( ( 'icon_linked' === k && v ) || ( 'icon_width' === k && val( cur, 'icon_linked' ) ) ) {
+			setField( cur, 'icon_height', val( cur, 'icon_width' ) );
+		}
+
 		if ( 'appear_mode' === k && 'percent' === v && val( cur, 'appear_value' ) > 100 ) {
 			setField( cur, 'appear_value', 100 );
 		}
@@ -260,6 +265,16 @@
 			o.textContent = v;
 		} );
 
+		// With linked values the height slider shows the width (the stored height of an older or inherited set may differ).
+		if ( val( cur, 'icon_linked' ) ) {
+			$$( '[data-field="icon_height"]' ).forEach( function ( el ) {
+				setCtl( el, val( cur, 'icon_width' ) );
+			} );
+			$$( '[data-out="icon_height"]' ).forEach( function ( o ) {
+				o.textContent = val( cur, 'icon_width' );
+			} );
+		}
+
 		$$( '[data-show-if]' ).forEach( function ( r ) {
 			r.hidden = ! evalCond( r.getAttribute( 'data-show-if' ) );
 		} );
@@ -340,6 +355,10 @@
 			r.classList.toggle( 'is-disabled', offNow );
 			r.inert = offNow || ( r.classList.contains( 'tja-dev-row' ) && locked );
 			r.setAttribute( 'aria-disabled', offNow ? 'true' : 'false' );
+
+			if ( ! why && ! r.hasAttribute( 'data-disable-note' ) ) {
+				return;
+			}
 
 			if ( ! why ) {
 				why = document.createElement( 'small' );

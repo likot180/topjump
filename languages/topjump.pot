@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: TopJump 1.0.0\n"
+"Project-Id-Version: TopJump 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
@@ -57,7 +57,7 @@ msgstr ""
 msgid "Restore this section to defaults?"
 msgstr ""
 
-#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:111 includes/frontend/class-topjump-frontend.php:113
+#: includes/admin/class-topjump-admin-assets.php:126 includes/admin/tabs/class-topjump-tab-behavior.php:113 includes/frontend/class-topjump-frontend.php:113
 msgid "To top"
 msgstr ""
 
@@ -407,7 +407,7 @@ msgstr ""
 msgid "Appearing animation"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:102
+#: includes/admin/tabs/class-topjump-tab-behavior.php:38 includes/admin/tabs/class-topjump-tab-behavior.php:104
 msgid "None"
 msgstr ""
 
@@ -516,42 +516,54 @@ msgid "100 % = no size change; the icon always stays inside the control"
 msgstr ""
 
 #: includes/admin/tabs/class-topjump-tab-behavior.php:89
-msgid "Different opacity on hover"
+msgid "Different icon color on hover"
 msgstr ""
 
 #: includes/admin/tabs/class-topjump-tab-behavior.php:89
-msgid "The control and the icon change their opacity smoothly while the pointer is over them."
+msgid "Changes only the icon, not the background or the label text. An image from the Media Library cannot be recolored."
 msgstr ""
 
 #: includes/admin/tabs/class-topjump-tab-behavior.php:90
-msgid "Control opacity on hover"
+msgid "Icon color on hover"
 msgstr ""
 
 #: includes/admin/tabs/class-topjump-tab-behavior.php:91
+msgid "Different opacity on hover"
+msgstr ""
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:91
+msgid "The control and the icon change their opacity smoothly while the pointer is over them."
+msgstr ""
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:92
+msgid "Control opacity on hover"
+msgstr ""
+
+#: includes/admin/tabs/class-topjump-tab-behavior.php:93
 msgid "Icon opacity on hover"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:95 includes/admin/tabs/class-topjump-tab-behavior.php:97
+#: includes/admin/tabs/class-topjump-tab-behavior.php:97 includes/admin/tabs/class-topjump-tab-behavior.php:99
 msgid "Label on hover"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:98
+#: includes/admin/tabs/class-topjump-tab-behavior.php:100
 msgid "A short text while the pointer is over the control or it has keyboard focus. It is not shown on touch screens."
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:103
+#: includes/admin/tabs/class-topjump-tab-behavior.php:105
 msgid "Tooltip"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:104
+#: includes/admin/tabs/class-topjump-tab-behavior.php:106
 msgid "Control expands"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "Label text"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-behavior.php:111
+#: includes/admin/tabs/class-topjump-tab-behavior.php:113
 msgid "up to 60 characters; empty = default text"
 msgstr ""
 
@@ -756,26 +768,38 @@ msgid "from the Media Library"
 msgstr ""
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:49
-msgid "Icon size"
+msgid "Icon width"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:49
+#: includes/admin/tabs/class-topjump-tab-icon.php:49 includes/admin/tabs/class-topjump-tab-icon.php:50
 msgid "percent of the control size"
 msgstr ""
 
 #: includes/admin/tabs/class-topjump-tab-icon.php:50
+msgid "Icon height"
+msgstr ""
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51 includes/admin/tabs/class-topjump-tab-position.php:68
+msgid "Link values"
+msgstr ""
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:51
+msgid "the same width and height; turn off to stretch the icon to both values"
+msgstr ""
+
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "Icon opacity"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:50
+#: includes/admin/tabs/class-topjump-tab-icon.php:52
 msgid "independent from the control opacity"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "Icon offset"
 msgstr ""
 
-#: includes/admin/tabs/class-topjump-tab-icon.php:51
+#: includes/admin/tabs/class-topjump-tab-icon.php:53
 msgid "horizontal and vertical shift"
 msgstr ""
 
@@ -833,10 +857,6 @@ msgstr ""
 
 #: includes/admin/tabs/class-topjump-tab-position.php:67
 msgid "from the top / bottom edge"
-msgstr ""
-
-#: includes/admin/tabs/class-topjump-tab-position.php:68
-msgid "Link values"
 msgstr ""
 
 #: includes/admin/tabs/class-topjump-tab-position.php:68

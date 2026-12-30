@@ -82,6 +82,8 @@ class Css_Builder {
 		$v['--tj-bg-op']  = self::num( $f['opacity'] / 100 );
 		$v['--tj-fg']     = $f['icon_color'];
 		$v['--tj-icon-op'] = self::num( $f['icon_opacity'] / 100 );
+		// Icon color on hover: always printed (a device can switch it off); without the option it is the normal color. Icon only.
+		$v['--tj-fg-h']   = $f['hover_icon_color'] ? $f['icon_color_hover'] : $f['icon_color'];
 		$v['--tj-border'] = $f['border_width'] > 0 ? (int) $f['border_width'] . 'px ' . $f['border_style'] . ' ' . $f['border_color'] : 'none';
 
 		$shadows = array();
@@ -96,7 +98,10 @@ class Css_Builder {
 
 		$v['--tj-shadow'] = $shadows ? implode( ',', $shadows ) : 'none';
 
-		$v['--tj-isize'] = (int) $f['icon_size'] . '%';
+		$v['--tj-iw']    = (int) $f['icon_width'] . '%';
+		$v['--tj-ih']    = self::icon_height( $f ) . '%';
+		// Image fit: contain keeps the shape (linked), fill stretches it. Built-in icons stretch through preserveAspectRatio="none".
+		$v['--tj-ifit']  = $f['icon_linked'] ? 'contain' : 'fill';
 		$v['--tj-ix']    = (int) $f['icon_x'] . 'px';
 		$v['--tj-iy']    = (int) $f['icon_y'] . 'px';
 
@@ -133,6 +138,13 @@ class Css_Builder {
 	}
 
 	/**
+	 * Effective icon height in percent: with linked values it is the width.
+	 */
+	public static function icon_height( array $f ) {
+		return (int) ( $f['icon_linked'] ? $f['icon_width'] : $f['icon_height'] );
+	}
+
+	/**
 	 * Hover scale of the icon, limited so that the icon box (size, offset) still fits inside the control: its farthest
 	 * corner must stay inside the inner shape (border and a 2 px margin taken off) also for round and rounded shapes.
 	 * It never goes below 100 %: an icon that does not fit at rest simply is not enlarged. Mirrored by iconScaleLimit() in preview.js.
@@ -148,13 +160,14 @@ class Css_Builder {
 		}
 
 		$w   = (float) $f['size'];
-		$a   = $w * (int) $f['icon_size'] / 100;
+		$aw  = $w * (int) $f['icon_width'] / 100;
+		$ah  = $w * self::icon_height( $f ) / 100;
 		$bw  = (float) $f['border_width'];
 		$h   = $w / 2 - $bw - 2;
 		$rho = max( 0.0, (int) $f['radius'] / 100 * $w - $bw - 2 );
 		$c   = $h - $rho;
-		$x   = $a / 2 + abs( (int) $f['icon_x'] );
-		$y   = $a / 2 + abs( (int) $f['icon_y'] );
+		$x   = $aw / 2 + abs( (int) $f['icon_x'] );
+		$y   = $ah / 2 + abs( (int) $f['icon_y'] );
 
 		$fits = function ( $s ) use ( $x, $y, $h, $rho, $c ) {
 			if ( $s * $x > $h || $s * $y > $h ) {

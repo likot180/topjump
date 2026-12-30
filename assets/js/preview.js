@@ -93,13 +93,14 @@
 	function iconScaleLimit( f ) {
 		var req = Math.max( 100, Math.min( 200, parseInt( f.icon_hover_scale, 10 ) || 100 ) ) / 100;
 		var w = f.size;
-		var a = w * f.icon_size / 100;
+		var aw = w * f.icon_width / 100;
+		var ah = w * ( f.icon_linked ? f.icon_width : f.icon_height ) / 100;
 		var bw = f.border_width;
 		var h = w / 2 - bw - 2;
 		var rho = Math.max( 0, f.radius / 100 * w - bw - 2 );
 		var c = h - rho;
-		var x = a / 2 + Math.abs( f.icon_x );
-		var y = a / 2 + Math.abs( f.icon_y );
+		var x = aw / 2 + Math.abs( f.icon_x );
+		var y = ah / 2 + Math.abs( f.icon_y );
 		var lo = 1;
 		var hi = req;
 		var i;
@@ -173,6 +174,7 @@
 		v[ '--tj-bg-op' ] = num( f.opacity / 100 );
 		v[ '--tj-fg' ] = f.icon_color;
 		v[ '--tj-icon-op' ] = num( f.icon_opacity / 100 );
+		v[ '--tj-fg-h' ] = f.hover_icon_color ? f.icon_color_hover : f.icon_color;
 		v[ '--tj-border' ] = f.border_width > 0 ? f.border_width + 'px ' + f.border_style + ' ' + f.border_color : 'none';
 
 		if ( f.shadow_blur || f.shadow_spread || f.shadow_x || f.shadow_y ) {
@@ -184,7 +186,9 @@
 		}
 
 		v[ '--tj-shadow' ] = shadows.length ? shadows.join( ',' ) : 'none';
-		v[ '--tj-isize' ] = f.icon_size + '%';
+		v[ '--tj-iw' ] = f.icon_width + '%';
+		v[ '--tj-ih' ] = ( f.icon_linked ? f.icon_width : f.icon_height ) + '%';
+		v[ '--tj-ifit' ] = f.icon_linked ? 'contain' : 'fill';
 		v[ '--tj-ix' ] = f.icon_x + 'px';
 		v[ '--tj-iy' ] = f.icon_y + 'px';
 		v[ '--tj-hbg' ] = f.hover_bg;

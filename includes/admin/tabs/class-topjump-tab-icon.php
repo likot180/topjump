@@ -46,7 +46,9 @@ class Tab_Icon extends Abstract_Tab {
 		echo Fields::card_open( __( 'Icon', 'topjump' ), true );
 		echo Fields::row( __( 'Icon style', 'topjump' ), __( 'click a tile to choose', 'topjump' ), Fields::choice( 'icon', $options, 'tja-icogrid', __( 'Icon style', 'topjump' ), true ), array( 'icon' ), 'data-top="1"' );
 		echo Fields::row( __( 'Custom image', 'topjump' ), __( 'from the Media Library', 'topjump' ), $media, array( 'icon_attachment' ), 'data-show-if="icon=custom"' );
-		echo Fields::row( __( 'Icon size', 'topjump' ), __( 'percent of the control size', 'topjump' ), Fields::range( 'icon_size', '%' ), array( 'icon_size' ), '', 'tja-icon-size' );
+		echo Fields::row( __( 'Icon width', 'topjump' ), __( 'percent of the control size', 'topjump' ), Fields::range( 'icon_width', '%' ), array( 'icon_width' ), '', 'tja-icon-width' );
+		echo Fields::row( __( 'Icon height', 'topjump' ), __( 'percent of the control size', 'topjump' ), Fields::range( 'icon_height', '%' ), array( 'icon_height' ), 'data-disable-if="icon_linked"', 'tja-icon-height' );
+		echo Fields::row( __( 'Link values', 'topjump' ), __( 'the same width and height; turn off to stretch the icon to both values', 'topjump' ), Fields::toggle( 'icon_linked' ), array( 'icon_linked' ) );
 		echo Fields::row( __( 'Icon opacity', 'topjump' ), __( 'independent from the control opacity', 'topjump' ), Fields::range( 'icon_opacity', '%' ), array( 'icon_opacity' ), '', 'tja-icon-opacity' );
 		echo Fields::row( __( 'Icon offset', 'topjump' ), __( 'horizontal and vertical shift', 'topjump' ), '<span class="tja-rng">X ' . Fields::number( 'icon_x', 'px' ) . ' Y ' . Fields::number( 'icon_y', 'px' ) . '</span>', array( 'icon_x', 'icon_y' ) );
 		echo Fields::card_close();
